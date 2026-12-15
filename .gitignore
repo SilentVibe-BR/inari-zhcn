@@ -1,0 +1,9 @@
+# 构建产物与本地原文，勿提交
+build/
+backup/
+work/
+*.bundle
+catalog.bin
+__pycache__/
+*.pyc
+.DS_Store
