@@ -1,0 +1,5804 @@
+[
+ {
+  "table": "DialogueTable",
+  "id": 124639420789809165,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_5AE565_DIALOGUE",
+  "zh": "看她们多<bounce><color=#FFC2CA>开心</bounce><color=white>啊。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 124639420789809167,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_YUKI_7955BF_DIALOGUE",
+  "zh": "是的，公主。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 124639421007912960,
+  "key": "DLG_Timeline_Branch_Template_Dialogue_730BA2_NAME",
+  "zh": "梅"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 124639421007912961,
+  "key": "DLG_Timeline_Branch_Template_Dialogue_730BA2_DIALOGUE",
+  "zh": "要怎么办？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 124639421007912962,
+  "key": "DLG_Timeline_Branch_Template_Dialogue_2E68E9_NAME",
+  "zh": "玩家"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 124639421007912963,
+  "key": "DLG_Timeline_Branch_Template_Dialogue_2E68E9_DIALOGUE",
+  "zh": "那个故事，再多讲一点。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 124639421007912964,
+  "key": "DLG_Timeline_Branch_Template_Dialogue_9F6722_NAME",
+  "zh": "玩家"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 124639421007912965,
+  "key": "DLG_Timeline_Branch_Template_Dialogue_9F6722_DIALOGUE",
+  "zh": "……所以最后怎么样了？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 124639421007912966,
+  "key": "DLG_Timeline_Branch_Template_Dialogue_494CB0_NAME",
+  "zh": "玩家"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 124639421007912967,
+  "key": "DLG_Timeline_Branch_Template_Dialogue_494CB0_DIALOGUE",
+  "zh": "明白了。出发吧。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 124639421179879426,
+  "key": "DLG_Timeline_Branch_Template_Branch_CP_D5A755_OPT_05F424",
+  "zh": "再聊一会儿"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 124639421179879427,
+  "key": "DLG_Timeline_Branch_Template_Branch_CP_D5A755_OPT_F7E7FB",
+  "zh": "立刻出发"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 124713118095908864,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_1680A4_DIALOGUE",
+  "zh": "饭纲，<waitfor=0.3><speed=5><size=30>所谓的处刑者，<speed=1><size=25><waitfor=0.3>就是你吗？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 124753728597139457,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperEnd_DoorKeeper_95BBC9_DIALOGUE",
+  "zh": "<shake>像你这样的人……<waitfor=0.4>又怎么可能……<waitfor=0.4>明白……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 124761919082995713,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperEnd_DoorKeeper_4D4E98_DIALOGUE",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 124767818757447681,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperStart_DoorKeeper_BC8858_DIALOGUE",
+  "zh": "<size=30>因为<waitfor=0.2>{impact t=1}这下面{/impact}<waitfor=0.4>发生什么……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125076059253121024,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_9959C4_DIALOGUE",
+  "zh": "啊。<waitfor=0.3>在这里，<waitfor=0.4>礼数只给客人，"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125076210885599233,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_39EB36_DIALOGUE",
+  "zh": "<size=30>{impact s=0.36 t=1}不给入侵者。{/impact}"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125079035787091969,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_CB1F6F_DIALOGUE",
+  "zh": "看来那小子把他那份办妥了。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125079998103035905,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_B113FA_DIALOGUE",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125135844623261696,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_8DCCA4_DIALOGUE",
+  "zh": "<shake><speed=0.5>原来你就是这样……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125135974382444545,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_6DD2AD_DIALOGUE",
+  "zh": "<shake>收割了我每一个士兵的灵魂。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125136776773771265,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_F6ED91_DIALOGUE",
+  "zh": "<shake t=1>都是为了什么？</shake>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125136870193504257,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_FBB2AB_DIALOGUE",
+  "zh": "<shake><speed=0.5>我的命？<waitfor=0.3><size=30>还是<i>绯红之花？</i>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125137484122169345,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_B9C7B9_DIALOGUE",
+  "zh": "<size=30>你们以高天界之名索取我们的土地……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125137579433533441,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_151D1B_DIALOGUE",
+  "zh": "<size=30>{impact t=1}但不是。{/impact}<waitfor=1.0>我什么都没有<waitfor=0.4><size=35>{impact t=1}给过你。{/impact}"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125138180095614977,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_03A4AC_DIALOGUE",
+  "zh": "<speed=5>我是她们的公主。<waitfor=1>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125376643642236929,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_D0802F_DIALOGUE",
+  "zh": "<color=#AA944AFF>一器容七者，<waitfor=0.3>将斩龙之颈。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125376779306999809,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_56C478_DIALOGUE",
+  "zh": "<color=#BEBEC2FF>是啊，<waitfor=0.3>我的女儿们，<waitfor=0.4>多半如此。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125376815562563585,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_8B50A2_DIALOGUE",
+  "zh": "<color=#BEBEC2FF>这样的白日梦，我一向视作……<waitfor=0.7>凡人的愚妄，直到今日。<waitfor=0.7>愚蠢。<waitfor=0.7>幼稚……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125376840707416065,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_25EA55_DIALOGUE",
+  "zh": "<color=#BEBEC2FF>可当我的亲生女儿动了这种念头……<waitfor=0.4>\n身为父亲，<waitfor=0.4>我无法容忍。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125376907984052225,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_1D693B_DIALOGUE",
+  "zh": "<color=#BEBEC2FF>我的每一位公主都以卓越的才华<br>与……<waitfor=0.8><i>品格治理她的领地。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125376969250250753,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_13A188_DIALOGUE",
+  "zh": "<color=#BEBEC2FF>那将是莫大的不幸。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125409882025041920,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_4B00C0_DIALOGUE",
+  "zh": "<color=#BEBEC2FF>以此世之秩序之名，<waitfor=0.4>我如此宣判……<waitfor=2.5>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128356683829166080,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_KANAE_B73384_DIALOGUE",
+  "zh": "<color=#BEBEC2FF>饭纲。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125399291973672960,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_PLAYER_C53FA4_DIALOGUE",
+  "zh": "<color=#ACA69EFF>……是，<waitfor=0.4>吾主。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128358864305209345,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_4BC4E7_DIALOGUE",
+  "zh": "<color=#BEBEC2FF>你的誓言。<waitfor=0.5>再为我背诵一次。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125399357497090049,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_PLAYER_5985D1_DIALOGUE",
+  "zh": "<color=#ACA69EFF>我乃您之利刃，您之暗影。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125399376916717569,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_PLAYER_58ACA2_DIALOGUE",
+  "zh": "<color=#ACA69EFF>我由您的意志锻成，"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125399395971440641,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_PLAYER_D101E2_DIALOGUE",
+  "zh": "<color=#ACA69EFF>由您的光芒铸就。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128359064046354433,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_0CC6EF_DIALOGUE",
+  "zh": "<color=#BEBEC2FF>在凡界……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128359106387853313,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_625524_DIALOGUE",
+  "zh": "<color=#BEBEC2FF>流传着一则预言，<waitfor=1.0>其源不详。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125376714840547329,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_PLAYER_720821_DIALOGUE",
+  "zh": "<color=#ACA69EFF>以七……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128378425700204545,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_710ABE_DIALOGUE",
+  "zh": "<color=#AA944AFF>待金雨再临<waitfor=0.3>劈开天地之日，"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128434344702603264,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_YUKI_D9AEC9_DIALOGUE",
+  "zh": "从花瓣的<color=#FFC2CA>新鲜程度<color=white>来看，"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128434414999138305,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_YUKI_CDCD94_DIALOGUE",
+  "zh": "以及它们蕴含的<color=#FFC2CA>能量<color=white>……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128434871293276161,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_90B656_DIALOGUE",
+  "zh": "<color=#DAD1D1FF><size=30><shine=#FFFFFFFF w=0.69 f=7.37><wave>很好！</wave></shine>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128435041321971713,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_YUKI_53A9FA_DIALOGUE",
+  "zh": "数据看来很乐观。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128435311481286657,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_602AF5_DIALOGUE",
+  "zh": "接下来只要<size=30><color=#FFF0C2>提高<color=white><size=25>产量……<waitfor=1.5>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128436201403543553,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_Soldier_ACB3DE_DIALOGUE",
+  "zh": "{impact s=0.31 t=1}<size=30><waitfor=0.1>公主！{/impact}"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128436977563693057,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_Soldier_F466D8_DIALOGUE",
+  "zh": "<shake><size=25>处、处刑者……！<waitfor=0.3><size=30><color=#F5D720FF>{impact t=1}处刑者{/impact}<waitfor=0.3><size=25><color=white>已经潜入城堡！"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128437329511936001,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_Soldier_0191DC_DIALOGUE",
+  "zh": "<size=30><shake t=1.11><color=#D60020>她……<waitfor=0.3>她朝这边来了。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128437668483002369,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_A96051_DIALOGUE",
+  "zh": "这是怎么回事？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128438975230996481,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_Soldier_194C12_DIALOGUE",
+  "zh": "那位……<waitfor=0.2>被称为<size=30><color=yellow>处刑者<color=white><size=25>的人，<waitfor=0.4>\n在日落时攻破了城墙……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128439018214223873,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_Soldier_AF9242_DIALOGUE",
+  "zh": "她宣称您已被剥夺了封号。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128439071108591617,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_Soldier_027661_DIALOGUE",
+  "zh": "而驻守在那里的人……<waitfor=0.3>他们……<waitfor=0.3>他们……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128439266064035841,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_E389B6_DIALOGUE",
+  "zh": "知道了。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128439330438213633,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_A3C658_DIALOGUE",
+  "zh": "<size=30><size=30>把所有人撤出城堡。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128439502610198529,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_70B3CC_DIALOGUE",
+  "zh": "<size=35><speed=5>遵命！<waitfor=1>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128439841262497793,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_Soldier_0EFAFB_DIALOGUE",
+  "zh": "<size=30><waitfor=0.1>{impact s=0.17 t=1}是，{/impact}<waitfor=0.3>{impact s=0.21 t=1}公主！{/impact}"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128440925477498881,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_432F5B_DIALOGUE",
+  "zh": "<color=#676767>伊兼警告过我们……<waitfor=0.5>看来是真的。<waitfor=1.0>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128442627098243073,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_YUKI_87B1C3_DIALOGUE",
+  "zh": "{impact s=0.3 t=1}公主，{/impact}<waitfor=0.3>这太危险了……<waitfor=1.2>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128442674577764353,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_YUKI_028E02_DIALOGUE",
+  "zh": "若是连您也出了事……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128442746250031105,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_210BD9_DIALOGUE",
+  "zh": "他们派来了处刑者。<waitfor=0.3>雪。<waitfor=0.3>这意味着我们的对手是<color=#FF2E49><size=30><br>高天界最强的刀。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128442794367086593,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_89807D_DIALOGUE",
+  "zh": "<size=30>只求稳妥，"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128442909005803521,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_8388A3_DIALOGUE",
+  "zh": "是不够的。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128443543679496193,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_62C801_DIALOGUE",
+  "zh": "而万一出了差错……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128443771811885057,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_576C4C_DIALOGUE",
+  "zh": "父亲一定正在天上看着。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 128443937436561409,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_00CE2D_DIALOGUE",
+  "zh": "<waitfor=0.2><size=30>是时候给他我的答复了。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 129470654263074816,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_YUKI_CCCCE9_DIALOGUE",
+  "zh": "这一切难道都是<waitfor=0.4>因为那则预言？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 129829997521092608,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperStart_DoorKeeper_8A6809_DIALOGUE",
+  "zh": "年年<waitfor=0.3><size=30><color=#FF3354>绯红之花<size=25><color=white>盛放繁茂，"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 129849833877880832,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperStart_DoorKeeper_C75C6F_DIALOGUE",
+  "zh": "<size=30><color=#FF3354>凡界各城也随之生机搏动。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 129849882569555969,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperStart_DoorKeeper_F9833E_DIALOGUE",
+  "zh": "而这一切<waitfor=0.2>都归功于我们的{impact s=0.3 t=1}公主。{/impact}<size=30><waitfor=0.3>不是<waitfor=0.3>你的君主。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 132019487745359872,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperStart_DoorKeeper_C1BA38_DIALOGUE",
+  "zh": "<size=30>所以，安静地了结吧。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 132381249824047104,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_PLAYER_0E4C2A_DIALOGUE",
+  "zh": "<shake>卡娜艾公主。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 132381249857601537,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_YUKI_F1542C_DIALOGUE",
+  "zh": "<color=#676767>……<waitfor=1.0>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 132381252168663045,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossEnd0_Izuna_C9BB2A_DIALOGUE",
+  "zh": "你的职责到此为止。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 132381252168663047,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossEnd0_Izuna_1AC0B5_DIALOGUE",
+  "zh": "你只是回归他的怀抱。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 126920688512540672,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossEnd0_Izuna_537E55_DIALOGUE",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 126558457576824833,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossEnd0_Kanae_22AE0E_DIALOGUE",
+  "zh": "静候他的旨意吧。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 129788345330966528,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossEnd0_Yuki_D1315B_DIALOGUE",
+  "zh": "不。<waitfor=0.3>她……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 132381252168663053,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossEnd0_Yuki_D16C6D_DIALOGUE",
+  "zh": "……永远不会……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 132381252168663055,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossEnd0_Yuki_23566B_DIALOGUE",
+  "zh": "……回到<waitfor=0.3>他的怀抱。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 125163252399218689,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_A5A7EA_DIALOGUE",
+  "zh": "生而为死，<waitfor=0.3>却从未停止活着……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 132381252353212421,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_2EF9DE_DIALOGUE",
+  "zh": "那就尽管来吧，<waitfor=0.4>使出你的全力。<waitfor=0.4><size=30>{impact s=0.26 t=1}饭纲，{/impact}<waitfor=0.3>{impact s=0.26 t=1}处刑者。{/impact}"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 132381252353212423,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_38D0FC_DIALOGUE",
+  "zh": "但我会反抗这一切。<size=30><waitfor=0.4>并且杀了你。<waitfor=0.4>{impact s=0.3 t=1}一次又一次。{/impact}"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 132382126278393857,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_C3EC87_DIALOGUE",
+  "zh": "看来<color=#F96883FF><size=30>新的栽培法<size=25><color=white>确实<br>奏效了。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 133954093344210945,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_Soldier_09564C_DIALOGUE",
+  "zh": "<shake m=1>守护者亚纪，他……</shake><waitfor=0.4>也已死在处刑者手中。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 133954321157832705,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_Soldier_1A6170_DIALOGUE",
+  "zh": "抱歉，雪小姐。<waitfor=1.0>我们找到他时……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 133956286050844673,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperStart_DoorKeeper_A2348C_DIALOGUE",
+  "zh": "<size=35>而那誓言永不破碎。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 133957313177174016,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperStart_DoorKeeper_232800_DIALOGUE",
+  "zh": "<size=35>拔刀吧，<waitfor=0.4>处刑者。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 133959938341715968,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_PLAYER_C8B390_DIALOGUE",
+  "zh": "<speed=0.5>你们这些人<waitfor=0.4>惯于偷袭。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 133960176188112897,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_PLAYER_D03893_DIALOGUE",
+  "zh": "……<waitfor=0.4>是。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 133960472326946817,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_PLAYER_42A91D_DIALOGUE",
+  "zh": "<shake>凡违逆他意志者"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 133960895297339393,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_PLAYER_C365B2_DIALOGUE",
+  "zh": "代价<waitfor=0.3>便是死。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 133961336953356289,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_F3D972_DIALOGUE",
+  "zh": "<shake>聪明。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 133961692206710785,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_2A1231_DIALOGUE",
+  "zh": "<speed=0.5>但你对这地方<waitfor=0.3><size=30><camshake=>{impact s=0.2 a=1.33 d=0.22 t=1}<speed=5>一无所知{/impact}<speed=0.5><waitfor=0.3><size=25>，<waitfor=0.3>处刑者。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 133961786029096961,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_AE6DF5_DIALOGUE",
+  "zh": "想要我的灵魂，<waitfor=0.3><size=30>你的对手<waitfor=0.2>是<waitfor=0.1><size=35>{impact s=0.3 t=1}我。{/impact}"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 133961862046662657,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_18EB7F_DIALOGUE",
+  "zh": "至于<size=30>父亲，<waitfor=0.4><size=25>把这<color=#E82A46><size=30>灾祸<size=25><color=#FFFFFFFF>降于我们的人……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 133962136744214529,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_PLAYER_5F933F_DIALOGUE",
+  "zh": "也将落得同样的下场。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 134202251595956225,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_YUKI_58B68A_DIALOGUE",
+  "zh": "我不能让它白白浪费。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 134485936509501440,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_88AC66_DIALOGUE",
+  "zh": "<size=35><color=#E82A46>……就让你的死，<waitfor=0.3>作为我给他的答复。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 134496875904450561,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_End_KANAE_1F11B7_DIALOGUE",
+  "zh": "{impact s=0.45 a=1.22 t=1}<size=30>在我成为他的女儿之前，{/impact}<waitfor=1>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 134519049239347200,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_End_KANAE_4F200F_DIALOGUE",
+  "zh": "你难道看不出这有多无关紧要？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 134519241514631169,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_End_KANAE_615CD0_DIALOGUE",
+  "zh": "<size=30>因为让这片土地活着的，是我的人民。<waitfor=1.2>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 134520372147994624,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_End_KANAE_3DD6D5_DIALOGUE",
+  "zh": "公主！<waitfor=0.3>您受伤了吗？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 134520420860641281,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_End_KANAE_EB4723_DIALOGUE",
+  "zh": "处刑者已死。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 134520497813536769,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_End_KANAE_1938C0_DIALOGUE",
+  "zh": "{impact t=1}遵命，{/impact}<waitfor=0.4>公主。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 134520565165670400,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_End_KANAE_597EA9_DIALOGUE",
+  "zh": "清点处刑者造成的损失，"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 134672983790665728,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_End_KANAE_9D935C_DIALOGUE",
+  "zh": "入夜前向我报告，<waitfor=0.3>连同阵亡者名单。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 135196794042662912,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_2C3B45_DIALOGUE",
+  "zh": "<size=22><color=#676767>命运真是<waitfor=0.4>爱开残酷的玩笑。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 135198880729874433,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_FB5515_DIALOGUE",
+  "zh": "但别搞错了。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 135201002183671809,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_417D1E_DIALOGUE",
+  "zh": "<size=30>命运或许是你的盟友，<waitfor=0.3>死亡是你的镰刀……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 135230688024543232,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_1E9874_DIALOGUE",
+  "zh": "这说明花瓣长势很好。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 135241276846981120,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_F18682_DIALOGUE",
+  "zh": "那<waitfor=0.3>就是流淌在这片土地血管里的东西。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 135247453819453440,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperStart_DoorKeeper_4D92ED_DIALOGUE",
+  "zh": "<size=30><waitfor=0.1>{impact s=0.37 t=1}就到{/impact}<waitfor=0.2>这里吧。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136002013156556801,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_C2A7E9_DIALOGUE",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136029627330019328,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_2B214B_DIALOGUE",
+  "zh": "<size=25><speed=0.5>五箱送往<color=yellow><size=30>科托森区<color=white>……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136029793906802688,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue(1)_8348F8_DIALOGUE",
+  "zh": "<speed=0.5>……<waitfor=0.4>咦？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136030542195802112,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_618172_DIALOGUE",
+  "zh": "<shake t=1>嗯唔……<waitfor=0.4>起，</shake><waitfor=1.0><size=35>{impact}嘿！{/impact}"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136030850431008768,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_1CA13A_DIALOGUE",
+  "zh": "啊——等等，不对。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136030856030404608,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_1CA13A_NAME",
+  "zh": "验收员青年"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136031725669007360,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_6D37B4_DIALOGUE",
+  "zh": "处刑者怎么会在这儿。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136032236459737088,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue(1)_CA2769_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136032248556109824,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue(1)_CA2769_DIALOGUE",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136035614799642624,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_4DE4CD_DIALOGUE",
+  "zh": "（就这样走远消失的NPC）"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136036300098584576,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_0F14AE_DIALOGUE",
+  "zh": "<color=#676767>……八、九、十……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136036303827320832,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_0F14AE_NAME",
+  "zh": "验收员青年"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136042989203963904,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_B18096_DIALOGUE",
+  "zh": "<size=25>我看看……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136048047408758784,
+  "key": "DLG_Timeline_NPC_SelfTalk_Template_Dialogue_E41048_DIALOGUE",
+  "zh": "<shake>我来这儿头一天，<waitfor=>就要死了吗……？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136061618779799552,
+  "key": "",
+  "zh": "年轻侍女"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136065853365895168,
+  "key": "",
+  "zh": "<shake>等、<waitfor=0.3>等一下……<waitfor=1.0>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136065927206617088,
+  "key": "",
+  "zh": "<shake>我还没逃出去呢……！<waitfor=1.5>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136066129439178752,
+  "key": "",
+  "zh": "（抱着箱子从梯子上下来，跑向看不见的地方<waitfor=1.0>）"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136363112297086976,
+  "key": "",
+  "zh": "十一箱送往科托森区，"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136363153065721856,
+  "key": "",
+  "zh": "九箱送往青铜城塞，都备好了！"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136363197705699328,
+  "key": "",
+  "zh": "究竟为什么<waitfor=0.4><size=30><color=yellow><i>处刑者</i><color=white><size=25>会在这里？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136363250709118976,
+  "key": "",
+  "zh": "……好啦！"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136363298788425728,
+  "key": "",
+  "zh": "究竟为什么<waitfor=0.4><size=30><color=yellow><i>处刑者</i><color=white><size=25>会在这里？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136363334473564160,
+  "key": "",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136363334473564161,
+  "key": "",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136395873938522112,
+  "key": "",
+  "zh": "小子，好了没？<waitfor=0.4>等她加完燃料，我们就出发。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136396511963463680,
+  "key": "",
+  "zh": "<color=#676767>……九、<speed=0.4>十、<speed=0.4>呃……<speed=0.4>十一。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136396831196135424,
+  "key": "",
+  "zh": "<color=#676767>一……<speed=0.4>二……<speed=0.4>三……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136397332507738112,
+  "key": "",
+  "zh": "<shake><color=#676767>啊——！<waitfor=0.4>马、马上就好，小姐！"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136405622377627648,
+  "key": "",
+  "zh": "<size=30>数快点！"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136406062045544448,
+  "key": "",
+  "zh": "<size=30>喂。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136406201388711936,
+  "key": "",
+  "zh": "<color=#676767>……八，<waitfor=0.4>九！好了。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136406455651614720,
+  "key": "",
+  "zh": "真是的……<waitfor=0.4>行了，走吧。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136406843188527104,
+  "key": "",
+  "zh": "……？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136406937354846208,
+  "key": "",
+  "zh": "<shake>欸？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136407066803650560,
+  "key": "",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136407066803650561,
+  "key": "",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136407136928219136,
+  "key": "",
+  "zh": "<shake>那、那个，花园那边是不是出了什么事？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136411627538825216,
+  "key": "",
+  "zh": "<shake>有什么该告诉我的事吗……？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136411831008706560,
+  "key": "",
+  "zh": "<shake>收、收到。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136411931986575360,
+  "key": "",
+  "zh": "<shake>闭嘴。我正数着呢。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136431943883374592,
+  "key": "",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136431943883374593,
+  "key": "",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136429957746618368,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_End_KANAE_9DA3CB_DIALOGUE",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641240508653568,
+  "key": "DLG_Timeline_NPC_SelfTalk_Template4_Dialogue_96D7E4_DIALOGUE",
+  "zh": "<shake>我来这儿头一天，<waitfor=>就要死了吗……？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243897651202,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_BC0D82_NAME",
+  "zh": "验收员青年"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243897651203,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_BC0D82_DIALOGUE",
+  "zh": "九箱送往青铜城塞，都备好了！"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243897651205,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_91AB67_NAME",
+  "zh": "验收员青年"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243897651204,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_91AB67_DIALOGUE",
+  "zh": "……好啦！"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243897651207,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_CB10E8_NAME",
+  "zh": "验收员青年"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243897651206,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_CB10E8_DIALOGUE",
+  "zh": "<color=#676767>……九、<speed=0.4>十、<speed=0.4>呃……<speed=0.4>十一。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243897651216,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue(1)_32236F_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243897651217,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue(1)_32236F_DIALOGUE",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243901845507,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue(2)_119DA6_NAME",
+  "zh": "列车司机"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243901845506,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue(2)_119DA6_DIALOGUE",
+  "zh": "<size=30>喂。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243901845511,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue(2)_E3EC60_NAME",
+  "zh": "列车司机"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243901845510,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue(2)_E3EC60_DIALOGUE",
+  "zh": "……？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243901845522,
+  "key": "DLG_Timeline_NPC_Interact_Template4_Dialogue_85AEFD_DIALOGUE",
+  "zh": "我现在什么都不明白了。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243901845530,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue_874276_NAME",
+  "zh": "少女机械师"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243901845529,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue_874276_DIALOGUE",
+  "zh": "<shake>刚被派到这儿<waitfor=>就要死了吗……？<waitfor=1.5>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243901845532,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue_B31432_NAME",
+  "zh": "少女机械师"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243901845531,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue_B31432_DIALOGUE",
+  "zh": "<shake>刚被派到这儿<waitfor=>就要死了吗……？<waitfor=1.5>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243901845542,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue(1)_91A55F_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243901845541,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue(1)_91A55F_DIALOGUE",
+  "zh": "你手上拿的是什么？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243901845544,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue(1)_6FF9DF_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243901845543,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue(1)_6FF9DF_DIALOGUE",
+  "zh": "你手上拿的是什么？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243901845546,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue(1)_B06E71_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243901845545,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue(1)_B06E71_DIALOGUE",
+  "zh": "你手上拿的是什么？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136641243901845549,
+  "key": "DLG_Timeline_NPC_SelfTalk_Template5_Dialogue_ECB12C_DIALOGUE",
+  "zh": "<shake>我还没逃出去呢……！<waitfor=1.5>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 136723217957994497,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_End_KANAE_061E29_DIALOGUE",
+  "zh": "不过……<waitfor=0.3>我们必须防备下一次攻击。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137064724237918208,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_D02EBE_DIALOGUE",
+  "zh": "……他不会仅凭<br><size=30><color=#F2E655FF>来路不明的传言就如此草率行事。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137071625436667905,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_047D5A_DIALOGUE",
+  "zh": "若他们夺走我的灵魂，<size=30><color=#FF2E49>进而掌控\n绯红之花……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137071693208231937,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_BD4E99_DIALOGUE",
+  "zh": "<size=30>……我必须阻止这一切。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137375633229430784,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue(1)_041DC5_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137375633191682048,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue(1)_041DC5_DIALOGUE",
+  "zh": "你手上拿的是什么？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137378175615188992,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue(2)_240E2B_NAME",
+  "zh": "机械师同伴"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137378279185137664,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue(2)_A52162_NAME",
+  "zh": "机械师同伴"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137378308377493504,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue(2)_A52162_DIALOGUE",
+  "zh": "原来你在这儿。我一直在找你——"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137378574799683584,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue(2)_4E6F01_NAME",
+  "zh": "机械师同伴"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137378574799683585,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue(2)_4E6F01_DIALOGUE",
+  "zh": "原来你在这儿。我一直在找你——"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137378630646841344,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue(2)_CDDA00_NAME",
+  "zh": "机械师同伴"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137378630646841345,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue(2)_CDDA00_DIALOGUE",
+  "zh": "原来你在这儿。我一直在找你——"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137378676494778369,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue_69B64E_NAME",
+  "zh": "少女机械师"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137378676494778368,
+  "key": "DLG_Timeline_NPC_Interact_Template5_Dialogue_69B64E_DIALOGUE",
+  "zh": "<shake>刚被派到这儿<waitfor=>就要死了吗……？<waitfor=1.5>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137452807248625664,
+  "key": "DLG_Timeline_NPC_Interact_Template4_Dialogue(1)_72E64A_DIALOGUE",
+  "zh": "听说啊……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137452930099789824,
+  "key": "DLG_Timeline_NPC_Interact_Template4_Dialogue(1)_930796_DIALOGUE",
+  "zh": "是从荒野的流浪汉口中传出来的预言。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137453049180274688,
+  "key": "DLG_Timeline_NPC_Interact_Template4_Dialogue_4F39FB_DIALOGUE",
+  "zh": "什么处刑者、天界之类的……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137453128880439296,
+  "key": "DLG_Timeline_NPC_Interact_Template4_Dialogue_F7DAD7_DIALOGUE",
+  "zh": "我原以为都是些跟我们无关的老故事。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137453222157565952,
+  "key": "DLG_Timeline_NPC_Interact_Template4_Dialogue(1)_B0B0F2_DIALOGUE",
+  "zh": "啊，公主说以后一定要备好一个避难用的应急包。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137453260971655168,
+  "key": "DLG_Timeline_NPC_Interact_Template4_Dialogue_97FB6E_DIALOGUE",
+  "zh": "……真的开战了吗？天界和地面？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137453299580223488,
+  "key": "DLG_Timeline_NPC_Interact_Template4_Dialogue(1)_C30489_DIALOGUE",
+  "zh": "哎，不会吧……总会平息的。不是说处刑者也死了吗？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137453343922405376,
+  "key": "DLG_Timeline_NPC_Interact_Template4_Dialogue_634F3F_DIALOGUE",
+  "zh": "哎，不会吧……总会平息的。不是说处刑者也死了吗？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137453434099941376,
+  "key": "DLG_Timeline_NPC_Interact_Template4_Dialogue_667270_DIALOGUE",
+  "zh": "先把那边那个培育剂样本递给我。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137453541310545920,
+  "key": "DLG_Timeline_NPC_Interact_Template4_Dialogue_326475_DIALOGUE",
+  "zh": "公主很强的。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137453591944183808,
+  "key": "DLG_Timeline_NPC_Interact_Template4_Dialogue(1)_E9B2F9_DIALOGUE",
+  "zh": "……等、等等。什、什么啊……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137454127665856512,
+  "key": "DLG_Timeline_NPC_Interact_Template4_Dialogue(1)_683BD6_DIALOGUE",
+  "zh": "就是说啊……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 137454310847889408,
+  "key": "DLG_Timeline_NPC_Interact_Template4_Dialogue(1)_708DD4_DIALOGUE",
+  "zh": "……真的开战了吗？天界和地面？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 138586855366934528,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperStart_DoorKeeper_6B166D_DIALOGUE",
+  "zh": "<size=30>我立誓守护她<waitfor=0.3><size=35><color=#10D0A8FF>与这座城堡<color=white><br><size=30>免于{impact s=0.3 t=1}任何{/impact}<waitfor=0.3>{impact s=0.3 t=1}以及{/impact}<waitfor=0.3>{impact s=0.3 t=1}所有威胁。{/impact}"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 138895777747386368,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperStart_DoorKeeper_522C78_DIALOGUE",
+  "zh": "<size=35><waitfor=0.1>{impact s=0.22 t=1}公主殿下不必知道。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139237513896083456,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_PLAYER_5C8B47_DIALOGUE",
+  "zh": "<color=#ACA69EFF>请随意吩咐……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139245318422085632,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_PLAYER_18A008_DIALOGUE",
+  "zh": "<color=#ACA69EFF>我任您驱使。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139651162376716288,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_60C0F5_DIALOGUE",
+  "zh": "<size=25>这片土地的人民、我的姐妹们……<waitfor=0.4><size=30><color=#FF2E49><br>都将陷入极大的危险。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139654159869624320,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_54CF5B_DIALOGUE",
+  "zh": "<color=#676767><waitfor=0.1>{impact s=0.1 t=1}不。{/impact}<waitfor=0.3>已经无所谓了。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139686311768309760,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_1781C7_DIALOGUE",
+  "zh": "可是……<waitfor=0.4>他还能图什么呢……？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139962357025611776,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking_Soldier1_C92FD6_DIALOGUE",
+  "zh": "话说，<waitfor=0.4>你听说了吗？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139962487275528193,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking_Soldier3_0EB892_DIALOGUE",
+  "zh": "嗯？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139963103636889601,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking_Soldier1_541F22_DIALOGUE",
+  "zh": "<size=20><color=#676767>就是那个……<waitfor=0.4>大家都在传的预言。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139963218627928065,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking_Soldier3_A18478_DIALOGUE",
+  "zh": "<shake t=1>得了吧。</shake><waitfor=0.2><size=30>那都是胡话。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139963349276303361,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking_Soldier2_985165_DIALOGUE",
+  "zh": "公主们毕竟是<size=30><color=#24E3AD>那位大人的女儿<size=25><color=white>啊。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139963476581818369,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking_Soldier2_CCEFCC_DIALOGUE",
+  "zh": "她们<waitfor=0.2>怎么会背叛自己的父亲？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139970421934006298,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking1_Soldier3_963974_DIALOGUE",
+  "zh": "我可不敢这么早下定论。<waitfor=0.4>我是说，<waitfor=0.4>你想想最近到处流传的那些<br><bounce>令人不安的传闻</bounce>。<waitfor=1.0>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139970421934006286,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking1_Soldier2_6789F9_DIALOGUE",
+  "zh": "<waitfor=0.1><size=30>{impact t=1}亵渎！{/impact}<waitfor=1.0>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139970421934006288,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking1_Soldier2_3D7ED9_DIALOGUE",
+  "zh": "只有蠢人才会<size=30>听到什么都信</size>！<waitfor=0.3>换作是我，说话前可得想清楚，除非你想被<waitfor=0.1>{impact s=0.3 t=1}劈{/impact}<waitfor=0.2>{impact s=0.3 t=1}下来！<waitfor=1.0>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139970421934006290,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking1_Soldier2_250517_DIALOGUE",
+  "zh": "说到这个……<waitfor=0.3><color=white>前阵子有个行商</color>路过，<color=#F5DD27><wave>也带来了他自己的见闻</wave></color>。<waitfor=1.0>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139970421934006292,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking1_Soldier2_0C73E1_DIALOGUE",
+  "zh": "他听说湖以北的一整个村庄都消失了，只留下<color=#E33124>一道闪光与一声惊雷。</color><waitfor=1.5>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139970421934006276,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking1_Soldier1_C20E7F_DIALOGUE",
+  "zh": "啊，传说中的<color=#F4E997FF><size=30>光之灾厄<size=25><color=white>又来了！<waitfor=0.4>\n{impact s=0.3 t=1}哈。{/impact}<waitfor=0.4>又不是真有人见过。<waitfor=1.5>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139970421934006278,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking1_Soldier1_1B513C_DIALOGUE",
+  "zh": "这种事你还是<br>别全信为好，<waitfor=0.5>朋友。<waitfor=1.0>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 139970421934006294,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking1_Soldier2_C9B93F_DIALOGUE",
+  "zh": "<size=30>{impact t=1}蠢货！<size=25>{/impact}<waitfor=0.3>没人见过，<waitfor=0.3>是因为他们<color=#E33124>全都<size=30>死了！<waitfor=1.0>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 140240880541843457,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_91E4F8_DIALOGUE",
+  "zh": "……<waitfor=1.0>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 140328612383375361,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_D523EB_DIALOGUE",
+  "zh": "唤醒黎明的是机械的锤击声……<waitfor=2.0>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 140338629991940097,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_F1E11A_DIALOGUE",
+  "zh": "是少年奔过街道时<br>怦怦跳动的心，<waitfor=1.5>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141016422626959360,
+  "key": "",
+  "zh": "不必畏惧死亡。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141023052009644033,
+  "key": "",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141023688403001345,
+  "key": "",
+  "zh": "<shake>……不过是一段漫长旅程的终点。</shake>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141026299210440705,
+  "key": "",
+  "zh": "<shake>不对。</shake>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141026365623050241,
+  "key": "",
+  "zh": "……？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141026785762287617,
+  "key": "",
+  "zh": "<shake>仅此而已。</shake>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141029426949070849,
+  "key": "",
+  "zh": "哪里的话"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141029685578244097,
+  "key": "",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141040447105343488,
+  "key": "",
+  "zh": "不过是回归那位大人的怀抱。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141040447105343490,
+  "key": "",
+  "zh": "滚。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141074767652331520,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossEnd0_Izuna_925813_DIALOGUE",
+  "zh": "不必畏惧死亡。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141165775803072512,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_5AD25E_DIALOGUE",
+  "zh": "花朵肆意盛放，<waitfor=0.4>城市因它们的力量<br>而灯火通明。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141166584984977408,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_60C665_DIALOGUE",
+  "zh": "以及暮色渐沉时，<br>少女紧抱书本的那股倔劲。<waitfor=1.5>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141376274566029312,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_255B03_DIALOGUE",
+  "zh": "<shake>等、<waitfor=0.3>{impact s=0.23 t=1}<size=30>等等……！"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141376326764142593,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_3BEEBA_DIALOGUE",
+  "zh": "<shake>求你，住手。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141376361727860737,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_009D5C_DIALOGUE",
+  "zh": "<shake>可、<waitfor=0.2>可是<waitfor=0.2>我知道高天界的意志不容违抗。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141376385119494145,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_F8A178_DIALOGUE",
+  "zh": "<shake>所以……<waitfor=0.4>我求你。<waitfor=0.3>离开吧，<waitfor=0.4>求你。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141376398834868225,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_512559_DIALOGUE",
+  "zh": "是。<waitfor=0.2>她……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141376460365307905,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_456FE8_DIALOGUE",
+  "zh": "<shake>她……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141376779539259393,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue_CFD313_DIALOGUE",
+  "zh": "卡娜艾公主<waitfor=0.4>对你那么重要吗？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141376874758348801,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue_F9E1F1_DIALOGUE",
+  "zh": "比那位大人本人还重要？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141377008258850817,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue_55BB93_DIALOGUE",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141377016425160705,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue_410BC9_DIALOGUE",
+  "zh": "不管你做过什么，<waitfor=0.4>或没做过什么，"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141377097291341825,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue_1F48EB_DIALOGUE",
+  "zh": "让开。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141425578488053760,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_1301A7_DIALOGUE",
+  "zh": "<shake>高天界的意志……<waitfor=0.2>我一直相信，那从来——<waitfor=0.4>从来不是我该质疑的。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141425588504051713,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_B0A7C5_DIALOGUE",
+  "zh": "<shake t=1>可是……这，<waitfor=0.3>这实在……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141425595454013441,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_FEF9D6_DIALOGUE",
+  "zh": "<shake>……我实在……<waitfor=0.3>无法理解。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141425606803800065,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_92AFD9_DIALOGUE",
+  "zh": "<shake>是因为我们不再祈祷了吗？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141425615838330881,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_215C32_DIALOGUE",
+  "zh": "<shake>还是说……<waitfor=0.2>是因为我们听到了那则预言？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141425746205687808,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue_BCAA87_DIALOGUE",
+  "zh": "……？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141426706579668993,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue_F64503_DIALOGUE",
+  "zh": "这事从来由不得你。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141429282901401600,
+  "key": "",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141514239619579904,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking_Soldier1_6F36DD_DIALOGUE",
+  "zh": "<color=#676767><size=20>公主们将会如何……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141696064832880640,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_E29DFC_DIALOGUE",
+  "zh": "<shake>若是我们侍奉他有失……<waitfor=0.4><br>若是因此才招来这一切……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141696228263936001,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_EC5E7C_DIALOGUE",
+  "zh": "<shake>从今往后，<waitfor=0.3>我们将全心奉献于<br>他的大业，<waitfor=0.3>我在此立誓。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141730931125731328,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Izna_99DD69_DIALOGUE",
+  "zh": "……<waitfor=0.4>卡娜艾公主。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141737018163937281,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Izna_80B7AD_DIALOGUE",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141737063030407169,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Izna_A4BE2D_DIALOGUE",
+  "zh": "旨意必将执行。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141737130600644609,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Izna_44609F_DIALOGUE",
+  "zh": "我是他的影子。<waitfor=0.3>我决不迟疑。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 141737563935162369,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_33CCDB_DIALOGUE",
+  "zh": "饭纲，<waitfor=0.4>处刑者。<waitfor=0.4>终究……<waitfor=0.4>还是到了这一步。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142098902364930048,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_C53D61_DIALOGUE",
+  "zh": "<shake>……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142103500316164096,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue(1)_83925E_DIALOGUE",
+  "zh": "<size=35>{impact s=0.3 t=1}雪小姐！{/impact}<waitfor=0.4><size=30>这里不安全！"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142106747475017729,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_5052FE_DIALOGUE",
+  "zh": "<shake>处刑者……<waitfor=0.3>她又来了。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142106861975322625,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_C531B7_DIALOGUE",
+  "zh": "<size=30>公主有危险。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142107108814307328,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue(1)_50B5D7_DIALOGUE",
+  "zh": "<size=30>通知<waitfor=0.1><size=35>{impact s=0.3 t=1}全体单位。{/impact}<waitfor=0.4><size=30>处刑者正逼近\n公主。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142107177403760640,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue(1)_C97244_DIALOGUE",
+  "zh": "<size=30>现在起进入红色警戒。<waitfor=0.4><color=#EC3238FF>\n建立<size=30>防线。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142107234047836160,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue(1)_F1F8DD_DIALOGUE",
+  "zh": "<size=35>决不能让她得逞。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142108022480519168,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue(1)_FD6002_DIALOGUE",
+  "zh": "……<waitfor=0.3>明白了。这里交给我们，<waitfor=0.3><size=30>请快去安全的地方。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142208849417289728,
+  "key": "DLG_Timeline_NPC_Kanae_12STG_Rifleman1_Soldier_36BF10_DIALOGUE",
+  "zh": "<size=30><shake>什——<waitfor=0.3>什么鬼……<waitfor=1.5>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142209727490637824,
+  "key": "DLG_Timeline_NPC_Kanae_12STG_Rifleman1_Soldier_72793D_DIALOGUE",
+  "zh": "<shake>退、<waitfor=0.3>退后……！<waitfor=1.5>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142478060878249984,
+  "key": "DLG_Timeline_NPC_Kanae_12STG_Rifleman2_Soldier_9D4771_DIALOGUE",
+  "zh": "咦……？<waitfor=0.3>这、<waitfor=0.3>这不可能……<waitfor=1.5>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142482084306305024,
+  "key": "DLG_Timeline_NPC_Kanae_12STG_Rifleman2_Soldier_A80E81_DIALOGUE",
+  "zh": "<size=30><shake>到——<waitfor=0.4>到底怎么回事！<waitfor=1.5>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142515341584449536,
+  "key": "DLG_Timeline_ch01_kanae_intro_YUKI_C17ECA_DIALOGUE",
+  "zh": "公主……<waitfor=0.8>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142517308914352128,
+  "key": "DLG_Timeline_ch01_kanae_intro_YUKI_FF2864_DIALOGUE",
+  "zh": "那么……<waitfor=0.3>也让我尽一份力。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142518302712741889,
+  "key": "DLG_Timeline_ch01_kanae_intro_YUKI_F690D6_DIALOGUE",
+  "zh": "城墙上的那些人用命为我们换来了这点时间……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142518432127991809,
+  "key": "DLG_Timeline_ch01_kanae_intro_KANAE_E13CBB_DIALOGUE",
+  "zh": "雪，去<color=#EFD43BFF>中央研究区<color=#FFFFFFFF>，把<size=30>这三年的账册与研究记录全部收集起来。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142518707941228545,
+  "key": "DLG_Timeline_ch01_kanae_intro_YUKI_CDA028_DIALOGUE",
+  "zh": "<color=#676767>账册、研究记录……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142547175391313920,
+  "key": "DLG_Timeline_ch01_kanae_intro_KANAE_64C0CF_DIALOGUE",
+  "zh": "清点完毕之后，和<br>其他研究员一起撤到安全处。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142561942478733313,
+  "key": "DLG_Timeline_ch01_kanae_intro_KANAE_E91C91_DIALOGUE",
+  "zh": "把那份关于如何以<size=30><color=#EFD43BFF>少量花朵取得最大输出<size=25><color=white>的报告抄三份，"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142574441789865985,
+  "key": "DLG_Timeline_ch01_kanae_intro_KANAE_215ABC_DIALOGUE",
+  "zh": "立刻<size=30><color=#EFD43BFF>急送<color=white><size=25>到<size=30><color=#2AE8B5>伊兼、卡托莉与梦的城堡。</color><waitfor=2.0>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142574612175077377,
+  "key": "DLG_Timeline_ch01_kanae_intro_YUKI_9AA6F0_DIALOGUE",
+  "zh": "是，公主。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142779854598651904,
+  "key": "DLG_Timeline_ch01_kanae_intro_YUKI_DCBA9C_DIALOGUE",
+  "zh": "<shake>守护者亚纪呢？<waitfor=0.3><size=30>他安全吗？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142830450731073536,
+  "key": "DLG_Timeline_ch01_aki_midboss_end_Player_D9CB6F_DIALOGUE",
+  "zh": "为何反抗？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142831001279610881,
+  "key": "DLG_Timeline_ch01_aki_midboss_end_Player_723572_DIALOGUE",
+  "zh": "这改变不了什么。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142831307908399105,
+  "key": "DLG_Timeline_ch01_aki_midboss_end_DoorKeeper_FA67DF_DIALOGUE",
+  "zh": "<shake><size=30><waitfor=0.1>{impact s=0.26 t=1}她……{/impact}"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142831445460598785,
+  "key": "DLG_Timeline_ch01_aki_midboss_end_DoorKeeper_C2DEF1_DIALOGUE",
+  "zh": "<shake><size=35>永远不会……<waitfor=1.3>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142846930579308544,
+  "key": "DLG_Timeline_ch01_kanae_intro_KANAE_1AA947_DIALOGUE",
+  "zh": "研究尚未完成，<waitfor=0.4><size=30>但仍有其用处。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 142856232060837888,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossEnd0_Izuna_6B44A5_DIALOGUE",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143120511808782336,
+  "key": "DLG_Timeline_ch01_kanae_phase2_start_Kanae_557A41_DIALOGUE",
+  "zh": "父亲赐予的，<waitfor=0.4>他自然也能收回……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143129053974446080,
+  "key": "DLG_Timeline_ch01_kanae_phase2_start_Kanae_1A322B_DIALOGUE",
+  "zh": "但我还不能<waitfor=0.4>就这样放手。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143166046859116544,
+  "key": "DLG_Timeline_ch01_kanae_phase2_start_Kanae_B9178A_DIALOGUE",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143258531262316544,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_PLAYER_EC23FC_DIALOGUE",
+  "zh": "<color=#ACA69EFF>……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143259321603407873,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_C8FCEF_DIALOGUE",
+  "zh": "<color=#BEBEC2FF>但若她们被虚妄的信仰裹挟，<br>并以此为旗聚集……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143270294267576321,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_5BBBC4_DIALOGUE",
+  "zh": "<color=#BEBEC2FF>听我号令，<waitfor=0.4>我最忠实的处刑者，<waitfor=0.4>饭纲。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143283072017580033,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_F26AD1_DIALOGUE",
+  "zh": "<color=#BEBEC2FF>抛开我个人的情感……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143501603330015232,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_612072_NAME",
+  "zh": "伊兼"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143501619578748928,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_612072_DIALOGUE",
+  "zh": "<color=#676767>……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143502910774263808,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_679397_NAME",
+  "zh": "伊兼"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143502910774263809,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_679397_DIALOGUE",
+  "zh": "风暴将至。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143503428611424256,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Kamura_CF3006_NAME",
+  "zh": "卡姆拉"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143503497247014912,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Kamura_CF3006_DIALOGUE",
+  "zh": "<color=#977230FF>那条龙……<waitfor=0.4>终于动了。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143503724653789184,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_DCA324_NAME",
+  "zh": "伊兼"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143503724653789185,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_DCA324_DIALOGUE",
+  "zh": "这将是一切的终结之始，"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143543535922003968,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_7AD2EC_NAME",
+  "zh": "伊兼"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143543535922003969,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_7AD2EC_DIALOGUE",
+  "zh": "……嗯。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143546036448608256,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_ABAA78_NAME",
+  "zh": "伊兼"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143546036448608257,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_ABAA78_DIALOGUE",
+  "zh": "当她跨过<color=#1AC790><size=30>青铜城塞<waitfor=0.3>的门槛……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143546361020628992,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_9FAE3A_NAME",
+  "zh": "伊兼"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143546361020628993,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_9FAE3A_DIALOGUE",
+  "zh": "……<waitfor=0.4>卡娜艾。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143554177164853248,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_F9BCBE_NAME",
+  "zh": "伊兼"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143554177210990592,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_F9BCBE_DIALOGUE",
+  "zh": "时候到了。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143556683999690752,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_6A7F2C_NAME",
+  "zh": "伊兼"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143556683999690753,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_6A7F2C_DIALOGUE",
+  "zh": "唤醒所有沉睡的机械。<size=30><waitfor=0.3><speed=5><camshake=1>准备迎战。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143567503215247360,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Saha_0EB4C0_NAME",
+  "zh": "萨哈"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143567503215247361,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Saha_0EB4C0_DIALOGUE",
+  "zh": "<color=#977230FF>您要我们怎么做？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143576010924703744,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_EE69C8_NAME",
+  "zh": "伊兼"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143576010924703745,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_EE69C8_DIALOGUE",
+  "zh": "但要静观风向。<waitfor=0.4><size=30>一旦<size=25>风向转变……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143576325329731584,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_42FBCC_NAME",
+  "zh": "伊兼"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143576325329731585,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_42FBCC_DIALOGUE",
+  "zh": "<color=#BC3030FF><size=30>便放出野火。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143581906316771328,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_72F161_NAME",
+  "zh": "伊兼"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143581906316771329,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_72F161_DIALOGUE",
+  "zh": "……<waitfor=0.3>萨哈。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143592716640403456,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_218B2E_NAME",
+  "zh": "伊兼"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143592716682346496,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_218B2E_DIALOGUE",
+  "zh": "<size=30><waitfor=0.1><speed=5>打开<waitfor=0.7>机库<waitfor=0.4>。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143600581019123712,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_24E995_NAME",
+  "zh": "伊兼"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143600581019123713,
+  "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_24E995_DIALOGUE",
+  "zh": "<speed=5><waitfor=0.1><size=35>终于<waitfor=0.2>，<waitfor=0.6>到了这一刻。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 42139115520,
+  "key": "CAP_TIMELINE_CUTSCENE_HighRealmOpening_CFC5DE",
+  "zh": "成为我的利刃、我的暗影，将她们带回来。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 42134921216,
+  "key": "CAP_TIMELINE_CUTSCENE_HighRealmOpening_FF9575",
+  "zh": "我将剥夺七位女儿的宝座，将她们收回我的怀抱。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 42130726912,
+  "key": "CAP_TIMELINE_CUTSCENE_HighRealmOpening_892FDE",
+  "zh": "谨遵吾主之命。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 42101366784,
+  "key": "CAP_TIMELINE_CUTSCENE_HighRealmOpening1_FA9E7A",
+  "zh": "——<i>《圣典》</i>·创世记"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 42097172480,
+  "key": "CAP_TIMELINE_CUTSCENE_HighRealmOpening1_F0A49A",
+  "zh": "自此，此界繁盛万年……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143864325439700992,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_E110D0_DIALOGUE",
+  "zh": "哼哼……哼哼"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143864881512136704,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_CD9E92_DIALOGUE",
+  "zh": "它<color=#EDD147FF><i>吱</i><color=#FFFFFFFF>了一声，然后就不转了……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143865649250123776,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_3909E4_DIALOGUE",
+  "zh": "……下面有什么卡住了吗？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143865694523441152,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_59B8D8_DIALOGUE",
+  "zh": "可这么窄的缝里能卡进什么呢……？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143865979337654272,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue(1)_F3F216_DIALOGUE",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143866134157803520,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_46E638_DIALOGUE",
+  "zh": "咦……这黑漆漆的是什么？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143866166550413312,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_D4DA9A_DIALOGUE",
+  "zh": "<speed=0.5>……<waitfor=0.4>{impact t=1}！！{/impact}"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143866382049558528,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_A8A5B8_DIALOGUE",
+  "zh": "<size=20><shake>啊，<waitfor=0.2>您、<waitfor=0.2>您好，<waitfor=0.2>处、处刑者小姐……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143866616527929344,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_9B55E2_DIALOGUE",
+  "zh": "<size=20><shake>我、<waitfor=0.2>我只是<waitfor=0.2>从邻城借调来的小机械师……！"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143866820660510720,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_07A245_DIALOGUE",
+  "zh": "<size=20><shake>我的灵魂还没长熟呢……<waitfor=0.2>不、<waitfor=0.2>不值得您费心……！"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143867207354368000,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_6E345A_DIALOGUE",
+  "zh": "<size=20><shake>饶、<waitfor=0.2>饶了我吧，我……<waitfor=0.2>我、<waitfor=0.2>我立刻回家……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 143918972925853696,
+  "key": "DLG_Timeline_ch01_kanae_phase2_start_Kanae_5A0855_DIALOGUE",
+  "zh": "每个夜晚……<waitfor=0.4>我都会站在这里<waitfor=0.4>俯瞰下方。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 144268868866490368,
+  "key": "DLG_Timeline_ch01_kanae_phase2_end_Izuna_855EE8_DIALOGUE",
+  "zh": "卡娜艾已被废黜。<waitfor=1.0>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 144328327366131712,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking_Auto_Soldier3_95D2E8_DIALOGUE",
+  "zh": "我甚至听说有人在造一台古怪的<color=#F5DD27><wave>飞行机械</wave><color=white>……<waitfor=1.5>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 144682738059788288,
+  "key": "DLG_Timeline_ch01_kanae_phase2_start_Kanae_DB96EF_DIALOGUE",
+  "zh": "这世界的命脉，并不在那些花瓣里。<waitfor=1.0>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 144736837362851840,
+  "key": "DLG_Timeline_ch01_aki_midboss_end_Player_F95FA6_DIALOGUE",
+  "zh": "……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 42092978176,
+  "key": "CAP_TIMELINE_CUTSCENE_HighRealmOpening1_C611F8",
+  "zh": "并唤出灵狐以维系绝对的秩序"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 42084589568,
+  "key": "CAP_TIMELINE_CUTSCENE_HighRealmOpening1_1CD80E",
+  "zh": "他生养七位女儿，以统御他的国度"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 42080395264,
+  "key": "CAP_TIMELINE_CUTSCENE_HighRealmOpening1_05E1E2",
+  "zh": "太初之时，青龙创世"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 41702907904,
+  "key": "CAP_TIMELINE_CUTSCENE_HighRealmOpening1_27F8CA",
+  "zh": "成为我的利刃、我的暗影，将她们带回来。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492448067584,
+  "key": "DLG_Timeline_ch01_aki_radio_Dialogue(1)_3D46C9_DIALOGUE",
+  "zh": "高天界，<waitfor=0.3>是吗。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492464844800,
+  "key": "DLG_Timeline_ch01_aki_radio_Izuna_F010D9_DIALOGUE",
+  "zh": "这些人是你带的？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492469039104,
+  "key": "DLG_Timeline_ch01_aki_radio_Izuna_060FA2_DIALOGUE",
+  "zh": "自今日起，<waitfor=0.3><color=#D7A130FF>卡娜艾公主<waitfor=0.3><color=white>已被剥夺封号。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492469039105,
+  "key": "DLG_Timeline_ch01_aki_radio_Izuna_CB66BA_DIALOGUE",
+  "zh": "忘却他恩泽者，绝不宽恕。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492469039106,
+  "key": "DLG_Timeline_ch01_aki_radio_Izuna_E0463C_DIALOGUE",
+  "zh": "……<waitfor=0.3>那就这样吧。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492469039107,
+  "key": "DLG_Timeline_ch01_aki_radio_Izuna_68B011_DIALOGUE",
+  "zh": "<size=30>日落前把她交到城门前。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492469039108,
+  "key": "DLG_Timeline_ch01_aki_radio_Izuna_393D7E_DIALOGUE",
+  "zh": "照那位大人的命令去做，<waitfor=0.4>她其余的\n臣民便可获赦。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492469039109,
+  "key": "DLG_Timeline_ch01_aki_radio_Izuna_82AA33_DIALOGUE",
+  "zh": "……我说得不清楚吗？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492469039110,
+  "key": "DLG_Timeline_ch01_aki_radio_Izuna_E425D7_DIALOGUE",
+  "zh": "你们一向服从高天界。<waitfor=0.3><br>这一次也不该例外。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492469039111,
+  "key": "DLG_Timeline_ch01_aki_radio_Izuna_3F63A5_DIALOGUE",
+  "zh": "身为高天界的处刑者，<waitfor=0.3>我前来<br>传达那位大人的意志。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492469039112,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_A762A0_DIALOGUE",
+  "zh": "<emotion=glitch><color=#AD9000>……<waitfor=0.3>你<waitfor=0.7>对我的<waitfor=0.2>部下<waitfor=0.1><size=30>{impact s=0.28 t=1}做了{/impact}<waitfor=0.3>{impact s=0.28 t=1}什么？{/impact}"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492469039113,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_FEC0EB_DIALOGUE",
+  "zh": "<emotion=glitch><size=30><color=#AD9000>报上名号。<waitfor=0.3>为何袭击我们？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492469039114,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_F93FF5_DIALOGUE",
+  "zh": "<emotion=glitch><color=#AD9000>那你可想错了。<waitfor=0.3>\n他的意志<waitfor=0.2><size=30>{impact s=0.28 t=1}或许{/impact}<waitfor=0.3>不可违抗，"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492469039115,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_44872F_DIALOGUE",
+  "zh": "<emotion=glitch><color=#AD9000>我——<size=30><waitfor=1.0>{impact s=0.25 t=1}我们{/impact}<waitfor=0.4 ><size=25>不能从命。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492469039116,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_22561A_DIALOGUE",
+  "zh": "<color=#AD9000><emotion=glitch>但若他要<size=30>把公主<size=25>从我们身边夺走……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492469039117,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_BC6835_DIALOGUE",
+  "zh": "<emotion=glitch><color=#5A4A27FF>……<waitfor=0.4>交出公主？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492469039118,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_0D2045_DIALOGUE",
+  "zh": "<color=#AD9000><emotion=glitch><size=30>我们不需要你的怜悯。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492469039119,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_8357E5_DIALOGUE",
+  "zh": "<color=#AD9000><emotion=glitch>你就算问上<waitfor=0.3><size=30>{impact s=0.12 t=1}一千{/impact}<waitfor=0.2>{impact s=0.02 t=1}遍。{/impact}<waitfor=1.0><size=25>我们也不会动摇。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492469039120,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_12A3F0_DIALOGUE",
+  "zh": "<emotion=glitch><color=#AD9000>我们知道对手是什么来头吗？</emotion>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492469039121,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_A1688E_DIALOGUE",
+  "zh": "<emotion=glitch><color=#AD9000>一只狐狸？<size=30>你确定？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492473233408,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_A2F1A6_DIALOGUE",
+  "zh": "<size=30><emotion=glitch><color=#A42020FF><speed=5>这<waitfor=0.3>究竟<waitfor=0.3><speed=1>是怎么回事？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492473233409,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_713F43_DIALOGUE",
+  "zh": "<emotion=glitch><color=#AD9000>他们派了高天界的使仆来？<waitfor=0.3>\n连个警告都没有？"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492473233410,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_EFFAF8_DIALOGUE",
+  "zh": "<emotion=glitch><color=#AD9000><size=25>很好。<waitfor=0.2><size=30>启动自动人偶。<waitfor=0.41>\n<size=33>不惜一切代价<camshake=>保护公主。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492473233411,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_2D8F62_DIALOGUE",
+  "zh": "<emotion=glitch><color=#AD9000>……怎么回事？<waitfor=0.3>{impact t=1}报告，士兵。{/impact}<waitfor=0.33><size=30>回答我！<waitfor=1.0>"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492473233412,
+  "key": "DLG_Timeline_ch01_aki_radio_Soldier_A1511B_DIALOGUE",
+  "zh": "守护者亚纪，<waitfor=0.3><size=30>我们与<br>东北哨所失去了联系，<waitfor=0.3>长官。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492473233413,
+  "key": "DLG_Timeline_ch01_aki_radio_Soldier_CA90F8_DIALOGUE",
+  "zh": "而且……<waitfor=0.3>这也许难以置信，<waitfor=0.3>但是……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492473233414,
+  "key": "DLG_Timeline_ch01_aki_radio_Soldier_96EE75_DIALOGUE",
+  "zh": "<color=#D53636FF><size=30>有入侵者<waitfor=0.3><color=white><size=25>似乎越过了城墙。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492473233415,
+  "key": "DLG_Timeline_ch01_aki_radio_Soldier_995B80_DIALOGUE",
+  "zh": "<shake><color=#676767>唔……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492473233416,
+  "key": "DLG_Timeline_ch01_aki_radio_Soldier_409272_DIALOGUE",
+  "zh": "我、<waitfor=0.2>我无法确认，<waitfor=0.2>长官。<waitfor=0.2>但若……<waitfor=0.2>哪怕只有一点可能……"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492477427712,
+  "key": "DLG_Timeline_ch01_aki_radio_Soldier_C87093_DIALOGUE",
+  "zh": "还没有。<waitfor=0.3>但我们找到的每一名士兵<br>都是被<size=30><speed=5>精准<waitfor=0.3>地一击毙命的。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145275492477427713,
+  "key": "DLG_Timeline_ch01_aki_radio_Soldier_B4B834_DIALOGUE",
+  "zh": "有一名幸存者说看见了<size=30><i>一只白狐。"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145353893754167296,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking_Soldier1_C92FD6_NAME",
+  "zh": "士兵1"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145353919804989440,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking_Soldier3_0EB892_NAME",
+  "zh": "士兵3"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145353973492080640,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking_Soldier1_541F22_NAME",
+  "zh": "士兵1"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145354066999894016,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking_Soldier1_6F36DD_NAME",
+  "zh": "士兵1"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145357298593685504,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking_Soldier2_985165_NAME",
+  "zh": "士兵2"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145357444509327360,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking_Soldier3_A18478_NAME",
+  "zh": "士兵2"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145357497009430528,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking_Soldier2_CCEFCC_NAME",
+  "zh": "士兵2"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145363492133658624,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_EFFAF8_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145380300798509056,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperStart_DoorKeeper_6B166D_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145380445082566656,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperEnd_DoorKeeper_95BBC9_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145380750541144064,
+  "key": "DLG_Timeline_ch01_aki_midboss_end_DoorKeeper_FA67DF_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145381124731781120,
+  "key": "DLG_Timeline_ch01_aki_midboss_end_DoorKeeper_C2DEF1_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145381714715164672,
+  "key": "DLG_Timeline_ch01_aki_midboss_end_Player_D9CB6F_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145381720515887104,
+  "key": "DLG_Timeline_ch01_aki_midboss_end_Player_723572_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145385471549063168,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_Soldier_194C12_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145385511793410048,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_Soldier_AF9242_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145385545142321152,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_Soldier_027661_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145385578885496832,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_Soldier_09564C_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145385608669249536,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_Soldier_1A6170_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 779601767817216,
+  "key": "CAP_Timeline_ch01_ikane_demoEnd_ToBeContinued",
+  "zh": "未完待续"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 792849909014528,
+  "key": "CAP_TIMELINE_CUTSCENE_CrimsonGarden_Lv001_Enter_Chapter",
+  "zh": "第一章"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 792849929986048,
+  "key": "CAP_TIMELINE_CUTSCENE_CrimsonGarden_Lv001_Enter_Name",
+  "zh": "处刑者"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145701718593585152,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_625524_NAME",
+  "zh": "龙主"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145703689853550592,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_0CC6EF_NAME",
+  "zh": "龙主"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145703694656028672,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_710ABE_NAME",
+  "zh": "龙主"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145710515038928896,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_12A3F0_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145710567253819392,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_713F43_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145710594017673216,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_2D8F62_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145710615349903360,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_A762A0_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145710628486463488,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_FEC0EB_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145710678465789952,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_F93FF5_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145710694450282496,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_44872F_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145774958158495744,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_Soldier_F466D8_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145775867911421952,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue(1)_83925E_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145783932064841728,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_56C478_NAME",
+  "zh": "龙主"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145783972200136704,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_1D693B_NAME",
+  "zh": "龙主"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 145784911694872576,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_4BC4E7_NAME",
+  "zh": "龙主"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146017284512538624,
+  "key": "DLG_Timeline_ch01_aki_midboss_end_Player_F95FA6_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146181103801024512,
+  "key": "DLG_Timeline_ch01_kanae_phase2_start_Kanae_5A0855_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146181291638734848,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_5AD25E_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146181511919386624,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_FB5515_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146181595553808384,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_D523EB_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146181723131953152,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_F1E11A_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146181865943810048,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_2EF9DE_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146181908687962112,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_417D1E_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146182155141070848,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_F18682_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146182623066013696,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_38D0FC_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146186026668212224,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_B113FA_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146186259145900032,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_F3D972_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146186300753395712,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_88AC66_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146186539497373696,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_03A4AC_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146186665414574080,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_End_KANAE_9DA3CB_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146196259788505088,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking1_Soldier3_963974_NAME",
+  "zh": "士兵3"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146196332018614272,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking1_Soldier2_3D7ED9_NAME",
+  "zh": "士兵2"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146196856075927552,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking1_Soldier2_C9B93F_NAME",
+  "zh": "士兵2"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146891874382110720,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_A96051_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146892702304165888,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_YUKI_F1542C_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 146892714299875328,
+  "key": "DLG_Timeline_ch01_kanae_intro_YUKI_DCBA9C_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 147195658928865280,
+  "key": "DLG_Timeline_ch01_aki_radio_Soldier_995B80_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 147209099336957952,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_AE6DF5_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 147211149684719616,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_FBB2AB_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 147211233650491392,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_End_KANAE_4F200F_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 148726528714162176,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_60C665_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 148731867580809216,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_C8FCEF_NAME",
+  "zh": "龙主"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 148732280036081664,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_60C0F5_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 149344668812787712,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_PLAYER_C8B390_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 149390382393671680,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking1_Soldier1_C20E7F_NAME",
+  "zh": "士兵1"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 149390586975043584,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking_Auto_Soldier3_95D2E8_NAME",
+  "zh": "士兵3"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 149390671003729920,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking1_Soldier2_250517_NAME",
+  "zh": "士兵3"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 149390753040121856,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking1_Soldier2_0C73E1_NAME",
+  "zh": "士兵3"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 149789205506891776,
+  "key": "DLG_Timeline_ch01_kanae_intro_YUKI_CDA028_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 149789517919625216,
+  "key": "DLG_Timeline_ch01_kanae_intro_YUKI_9AA6F0_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 149790020489519104,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_C53D61_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 149790810784473088,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_5052FE_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 149793833447399424,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossEnd0_Yuki_D16C6D_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 149795082964115456,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_YUKI_53A9FA_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 149795868217516032,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_YUKI_87B1C3_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 149800757907898368,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperStart_DoorKeeper_8A6809_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 152976935544111104,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking1_Soldier1_1B513C_NAME",
+  "zh": "士兵1"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 152977729387446272,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_Tutorial_RiflemenTalking1_Soldier2_6789F9_NAME",
+  "zh": "士兵2"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 152980151820304384,
+  "key": "DLG_Timeline_ch01_aki_radio_Soldier_A1511B_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 152981105760223232,
+  "key": "DLG_Timeline_ch01_aki_radio_Soldier_C87093_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 152981213990043648,
+  "key": "DLG_Timeline_ch01_aki_radio_Soldier_CA90F8_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 152982477041778688,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_A1688E_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 152982578225168384,
+  "key": "DLG_Timeline_ch01_aki_radio_Soldier_B4B834_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 152982627223027712,
+  "key": "DLG_Timeline_ch01_aki_radio_Soldier_409272_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 152983962320322560,
+  "key": "DLG_Timeline_ch01_aki_radio_Izuna_3F63A5_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 152984123410956288,
+  "key": "DLG_Timeline_ch01_aki_radio_Izuna_060FA2_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 152984133330485248,
+  "key": "DLG_Timeline_ch01_aki_radio_Izuna_68B011_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 152984308203601920,
+  "key": "DLG_Timeline_ch01_aki_radio_Izuna_393D7E_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 152984918260924416,
+  "key": "DLG_Timeline_ch01_aki_radio_AkiTele_A2F1A6_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 152985066617651200,
+  "key": "DLG_Timeline_ch01_aki_radio_Izuna_E425D7_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 152995093998944256,
+  "key": "DLG_Timeline_ch01_aki_radio_Izuna_82AA33_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153002535692484608,
+  "key": "DLG_Timeline_ch01_aki_radio_Izuna_F010D9_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153002964505542656,
+  "key": "DLG_Timeline_ch01_aki_radio_Izuna_CB66BA_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153003007434244096,
+  "key": "DLG_Timeline_ch01_aki_radio_Izuna_E0463C_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153004747789385728,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_PLAYER_C53FA4_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153004831692242944,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_D0802F_NAME",
+  "zh": "龙主"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153004913116266496,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_8B50A2_NAME",
+  "zh": "龙主"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153005182151507968,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_5BBBC4_NAME",
+  "zh": "龙主"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153005306697170944,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_4B00C0_NAME",
+  "zh": "龙主"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153006553206571008,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_F26AD1_NAME",
+  "zh": "龙主"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153007922877513728,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_25EA55_NAME",
+  "zh": "龙主"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153009020883386368,
+  "key": "DLG_TIMELINE_CUTSCENE_HighRealmOpening_PLAYER_EC23FC_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153011004181004288,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperStart_DoorKeeper_4D92ED_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153011197513252864,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperStart_DoorKeeper_C75C6F_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153011275783159808,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperStart_DoorKeeper_F9833E_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153011353805602816,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperStart_DoorKeeper_232800_NAME",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153016933043617792,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_DoorKeeperEnd_DoorKeeper_4D4E98_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153023078621724672,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_C3EC87_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153023414992322560,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_Soldier_0191DC_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153023858955206656,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_A3C658_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153023951414444032,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_D02EBE_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153023997384015872,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_1781C7_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153024094855446528,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_047D5A_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153024218918764544,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_BD4E99_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153024259536404480,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_210BD9_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153024461282426880,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_KANAE_8388A3_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153024512482295808,
+  "key": "DLG_Timeline_ch01_kanae_intro_YUKI_FF2864_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153024576965525504,
+  "key": "DLG_Timeline_ch01_kanae_intro_YUKI_F690D6_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153024590756397056,
+  "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_YUKI_58B68A_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153025074288345088,
+  "key": "DLG_Timeline_ch01_kanae_intro_KANAE_E91C91_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153025227099422720,
+  "key": "DLG_Timeline_ch01_kanae_intro_KANAE_E13CBB_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153025315708289024,
+  "key": "DLG_Timeline_ch01_kanae_intro_KANAE_215ABC_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153025409128022016,
+  "key": "DLG_Timeline_ch01_kanae_intro_KANAE_1AA947_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153025441252196352,
+  "key": "DLG_Timeline_ch01_kanae_intro_KANAE_64C0CF_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153026237742137344,
+  "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue(1)_F3F216_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153026532337467392,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_1680A4_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153026568181989376,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_CB1F6F_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153026645650784256,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_PLAYER_42A91D_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153026719579586560,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_PLAYER_C365B2_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153026826655973376,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_PLAYER_5F933F_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153026975654428672,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_18EB7F_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153027689386557440,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_B9C7B9_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153029565830086656,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_151D1B_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153030178534014976,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_End_KANAE_061E29_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153030203414626304,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_End_KANAE_597EA9_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153030243998711808,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_End_KANAE_9D935C_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153030287103574016,
+  "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_End_KANAE_1938C0_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153030403994632192,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_255B03_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153030579211681792,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_1301A7_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153030635339857920,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_B0A7C5_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153030667757633536,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_FEF9D6_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153030718873616384,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_215C32_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153030801115529216,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue_CFD313_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153030835756285952,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_456FE8_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153030877435084800,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_512559_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153030909454401536,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_009D5C_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153030959333064704,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_E29DFC_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153031037946904576,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_EC5E7C_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153031081638969344,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue_1F48EB_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153031641419169792,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue(1)_FD6002_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153031718539837440,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue(1)_50B5D7_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153031787557109760,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue(1)_C97244_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153031962010796032,
+  "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue(1)_F1F8DD_NAME",
+  "zh": "士兵"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153032308389003264,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Izna_99DD69_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153032326453870592,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossStart_Kanae_33CCDB_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153032397362774016,
+  "key": "DLG_Timeline_ch01_kanae_phase2_start_Kanae_1A322B_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153032613004525568,
+  "key": "DLG_Timeline_ch01_kanae_phase2_start_Kanae_DB96EF_NAME",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153033686373056512,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossEnd0_Izuna_6B44A5_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153033717251522560,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossEnd0_Izuna_537E55_NAME",
+  "zh": "饭纲"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153033773560053760,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossEnd0_Yuki_D1315B_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "DialogueTable",
+  "id": 153033935623766016,
+  "key": "DLG_TIMELINE_CUTSCENE_CrimsonGarden_BossEnd0_Yuki_23566B_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288903573504,
+  "key": "UI_MainMenu_EasyMode",
+  "zh": "简单"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156417,
+  "key": "UI_MainMenu_SetDefaultButton",
+  "zh": "恢复默认"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156418,
+  "key": "UI_MainMenu_ShurikenCancle_Title",
+  "zh": "收回苦无"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156419,
+  "key": "UI_MainMenu_ShurikenThrow_Title",
+  "zh": "投掷苦无"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156420,
+  "key": "UI_MainMenu_Attack_Title",
+  "zh": "斩击"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156421,
+  "key": "UI_MainMenu_Dash_Title",
+  "zh": "冲刺"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156422,
+  "key": "UI_MainMenu_Interactive_Title",
+  "zh": "互动"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156424,
+  "key": "UI_MainMenu_Jump_Title",
+  "zh": "跳跃"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156426,
+  "key": "UI_MainMenu_GamePad",
+  "zh": "手柄"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156427,
+  "key": "UI_MainMenu_ShurikenMove_Title",
+  "zh": "苦无瞬移"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156435,
+  "key": "UI_MainMenu_DownJump_Title",
+  "zh": "下"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156436,
+  "key": "UI_MainMenu_Up_Title",
+  "zh": "上"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156437,
+  "key": "UI_MainMenu_Right_Title",
+  "zh": "右"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156438,
+  "key": "UI_MainMenu_Left_Title",
+  "zh": "左"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156440,
+  "key": "UI_MainMenu_KeyBoard",
+  "zh": "键盘"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156443,
+  "key": "Ui_FrameLimit_Unlimit",
+  "zh": "无限制"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156444,
+  "key": "UI_MainMenu_FrameLimit_Title",
+  "zh": "帧率上限"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156447,
+  "key": "UI_MainMenu_DirMouseCursor",
+  "zh": "朝鼠标光标方向攻击"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156448,
+  "key": "UI_MainMenu_GamePadDeadzone",
+  "zh": "手柄摇杆灵敏度"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156449,
+  "key": "UI_MainMenu_GamePadViberate",
+  "zh": "手柄震动强度"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156450,
+  "key": "UI_MainMenu_CameraShake",
+  "zh": "无"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156453,
+  "key": "UI_MainMenu_Audio",
+  "zh": "音频"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156454,
+  "key": "UI_MainMenu_Video",
+  "zh": "画面"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156455,
+  "key": "UI_MainMenu_GamePlay",
+  "zh": "玩法"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156460,
+  "key": "UI_MainMenu_BossChallenge",
+  "zh": "首领挑战"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156461,
+  "key": "UI_MainMenu_Credit_Title",
+  "zh": "制作人员"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288916156462,
+  "key": "UI_MainMenu_NewGame_Title",
+  "zh": "新游戏"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350720,
+  "key": "UI_MainMenu_Load_Title",
+  "zh": "读取"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350728,
+  "key": "UI_MainMenu_FullScreen_Title",
+  "zh": "显示模式"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350729,
+  "key": "UI_MainMenu_Resolution_Title",
+  "zh": "分辨率"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350731,
+  "key": "UI_MainMenu_CamShake_Title",
+  "zh": "镜头震动"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350732,
+  "key": "UI_MainMenu_Vsync_Title",
+  "zh": "垂直同步"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350733,
+  "key": "UI_MainMenu_SFXVolume_Title",
+  "zh": "音效"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350735,
+  "key": "UI_MainMenu_MasterVolume_Title",
+  "zh": "主音量"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350736,
+  "key": "UI_MainMenu_Brightness_Title",
+  "zh": "亮度"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350739,
+  "key": "UI_MainMenu_BGM_Title",
+  "zh": "音乐"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350740,
+  "key": "UI_MainMenu_NormalModeDescription",
+  "zh": "推荐给希望\n多一点容错空间的玩家。\n受到一次攻击后可获得\n一次额外的存活机会。"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350748,
+  "key": "UI_MainMenu_ExitGame",
+  "zh": "退出"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350749,
+  "key": "UI_MainMenu_Credit",
+  "zh": "制作人员"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350750,
+  "key": "UI_MainMenu_Option",
+  "zh": "选项"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350751,
+  "key": "UI_MainMenu_StartGame",
+  "zh": "开始游戏"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350755,
+  "key": "UI_MainMenu_Language",
+  "zh": "语言 - 简体中文"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350763,
+  "key": "UI_MainMenu_Option_Button",
+  "zh": "选项"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350764,
+  "key": "UI_MainMenu_Resume_Button",
+  "zh": "继续游戏"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350765,
+  "key": "UI_MainMenu_No",
+  "zh": "否"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350766,
+  "key": "UI_MainMenu_Yes",
+  "zh": "是"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350767,
+  "key": "UI_Interaction_Active",
+  "zh": "启动"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350769,
+  "key": "UI_Interaction_Speak",
+  "zh": "交谈"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350770,
+  "key": "UI_PersistableGameScene_MainMenu",
+  "zh": "主菜单"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350771,
+  "key": "UI_MainMenu_ConfirmPannel_State0",
+  "zh": "要退出游戏吗？"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350772,
+  "key": "UI_MainMenu_ConfirmPannel_State1",
+  "zh": "剧情模式推荐给想专注剧情的玩家。\n玩家生命值提升，战斗难度降低。"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350773,
+  "key": "UI_MainMenu_ConfirmPannel_State2",
+  "zh": "要返回主菜单吗？"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350774,
+  "key": "UI_PersistableGameScene_Text (TMP)",
+  "zh": "载入中……"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350775,
+  "key": "UI_ConfirmDeleteSaveFile",
+  "zh": "确定要删除存档栏位 {0} 吗？"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350776,
+  "key": "UI_MainMenu_Toggle_State0",
+  "zh": "开"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350777,
+  "key": "UI_MainMenu_Toggle_State1",
+  "zh": "关"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350778,
+  "key": "UI_PopUp_Cancel",
+  "zh": "关闭"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350779,
+  "key": "Ui_ScreenMode_FullScreen",
+  "zh": "全屏"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350780,
+  "key": "Ui_ScreenMode_Window",
+  "zh": "窗口"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350781,
+  "key": "Ui_ScreenMode_FullScreenWindow",
+  "zh": "无边框窗口"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350782,
+  "key": "UI_Area_EastFactory3Refinery",
+  "zh": "第三花瓣加工厂"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350783,
+  "key": "UI_Area_CentralConservatoryOfPrincessKanae",
+  "zh": "中央温室"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350786,
+  "key": "UI_Area_CastleGateOfKaenCastle",
+  "zh": "北门"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350787,
+  "key": "Ui_None",
+  "zh": "-"
+ },
+ {
+  "table": "UITable",
+  "id": 39459288920350788,
+  "key": "UI_ConfirmChallengeMode",
+  "zh": "本首领挑战推荐给\n已通关本作的玩家。\n难度极高，\n部分关卡可能令人感到不公平与压力。"
+ },
+ {
+  "table": "UITable",
+  "id": 124530127621054464,
+  "key": "UI_MainMenu_DashAttack_Title",
+  "zh": "引爆印记"
+ },
+ {
+  "table": "UITable",
+  "id": 126704794406477824,
+  "key": "UI_Cutscene_Hint_Skip",
+  "zh": "跳过"
+ },
+ {
+  "table": "UITable",
+  "id": 135442889247285248,
+  "key": "UI_ConfirmTimeAttackRetry",
+  "zh": "要再试一次吗？"
+ },
+ {
+  "table": "UITable",
+  "id": 135453143913717760,
+  "key": "UI_MainMenu_HardMode",
+  "zh": "困难"
+ },
+ {
+  "table": "UITable",
+  "id": 135453143930494976,
+  "key": "UI_MainMenu_HardModeDescription",
+  "zh": "推荐给追求残酷挑战的玩家。\n受到一次攻击即会死亡。\n没有任何容错空间。"
+ },
+ {
+  "table": "UITable",
+  "id": 142286287178555392,
+  "key": "UI_MainMenu_AMB_Title",
+  "zh": "环境音"
+ },
+ {
+  "table": "UITable",
+  "id": 143782985323241472,
+  "key": "UI_Area_PalaceOfPrincessKanae",
+  "zh": "内殿"
+ },
+ {
+  "table": "UITable",
+  "id": 143842992274227200,
+  "key": "UI_Area_TheCrimsonGardens",
+  "zh": "绯红花园"
+ },
+ {
+  "table": "UITable",
+  "id": 143845353780625408,
+  "key": "UI_Area_TheCrimsonGardens_Desc",
+  "zh": "绯红之花的唯一产地，凡界的命脉所在"
+ },
+ {
+  "table": "UITable",
+  "id": 143845844660994048,
+  "key": "UI_Area_ResearchLab",
+  "zh": "中央研究区"
+ },
+ {
+  "table": "UITable",
+  "id": 143861738292330496,
+  "key": "UI_Area_CastleWalls",
+  "zh": "北门桥"
+ },
+ {
+  "table": "UITable",
+  "id": 143873322142089216,
+  "key": "UI_Area_AudienceChamber",
+  "zh": "谒见厅"
+ },
+ {
+  "table": "UITable",
+  "id": 143881405392175104,
+  "key": "UI_Area_TheHighRealm",
+  "zh": "高天界"
+ },
+ {
+  "table": "UITable",
+  "id": 143883095486971904,
+  "key": "UI_Area_TheCrimsonGardensIntro",
+  "zh": "卡娜艾公主的领地：绯红花园"
+ },
+ {
+  "table": "UITable",
+  "id": 143883180916555776,
+  "key": "UI_Area_TheCrimsonGardensIntro_Desc",
+  "zh": "绯红之花的唯一产地，凡界的命脉所在"
+ },
+ {
+  "table": "UITable",
+  "id": 144557234640117760,
+  "key": "UI_TutorialArchive_BasicCombat",
+  "zh": "基础战斗"
+ },
+ {
+  "table": "UITable",
+  "id": 144557234640117761,
+  "key": "UI_TutorialArchive_SpecialShuriken",
+  "zh": "特殊苦无"
+ },
+ {
+  "table": "UITable",
+  "id": 144557687629144064,
+  "key": "UI_MainMenu_Tutorial_Button",
+  "zh": "操作指南"
+ },
+ {
+  "table": "UITable",
+  "id": 144595185268940800,
+  "key": "UI_MainMenu_SpecialShuriken_Title",
+  "zh": "特殊苦无"
+ },
+ {
+  "table": "UITable",
+  "id": 144805117570310144,
+  "key": "UI_Load_Continue",
+  "zh": "继续"
+ },
+ {
+  "table": "UITable",
+  "id": 144805117872300032,
+  "key": "UI_Load_AreaSelect",
+  "zh": "选择区域"
+ },
+ {
+  "table": "UITable",
+  "id": 144805117872300033,
+  "key": "UI_Load_DeleteData",
+  "zh": "删除数据"
+ },
+ {
+  "table": "UITable",
+  "id": 144807746568445952,
+  "key": "UI_Load_ConfirmAreaChange",
+  "zh": "更换区域会重置你在当前区域的进度。\n要更换区域吗？"
+ },
+ {
+  "table": "UITable",
+  "id": 144826955247640576,
+  "key": "UI_MainMenu_DeathCountDisplay",
+  "zh": "显示死亡次数"
+ },
+ {
+  "table": "UITable",
+  "id": 144826955331526656,
+  "key": "UI_MainMenu_GamePadAimAssist",
+  "zh": "手柄辅助瞄准强度"
+ },
+ {
+  "table": "UITable",
+  "id": 144826955331526657,
+  "key": "UI_MainMenu_GamePadAimSnap",
+  "zh": "手柄吸附瞄准强度"
+ },
+ {
+  "table": "UITable",
+  "id": 144840299576811520,
+  "key": "UI_MainMenu_SwitchToEasy_Button",
+  "zh": "切换到简单模式"
+ },
+ {
+  "table": "UITable",
+  "id": 144840299669086208,
+  "key": "UI_ConfirmSwitchToEasy",
+  "zh": "难度将降低为简单，你可以在受到一次攻击后存活。\n此更改后无法再切回困难模式。"
+ },
+ {
+  "table": "UITable",
+  "id": 144916108182282240,
+  "key": "UI_MainMenu_CameraShake_Full",
+  "zh": "100%"
+ },
+ {
+  "table": "UITable",
+  "id": 144916108199059456,
+  "key": "UI_MainMenu_CameraShake_Half",
+  "zh": "50%"
+ },
+ {
+  "table": "UITable",
+  "id": 144949478123626496,
+  "key": "UI_Boss_Kanae",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "UITable",
+  "id": 144949478132015106,
+  "key": "UI_Boss_KanaeDoorKeeper",
+  "zh": "亚纪"
+ },
+ {
+  "table": "UITable",
+  "id": 144949478132015107,
+  "key": "UI_Qte_Success",
+  "zh": "成功"
+ },
+ {
+  "table": "UITable",
+  "id": 144949478136209408,
+  "key": "UI_Qte_Fail",
+  "zh": "失败"
+ },
+ {
+  "table": "UITable",
+  "id": 144970576529711104,
+  "key": "UI_Boss_Kanae_Title",
+  "zh": "公主"
+ },
+ {
+  "table": "UITable",
+  "id": 144970576538099712,
+  "key": "UI_Boss_KanaeDoorKeeper_Title",
+  "zh": "守护者"
+ },
+ {
+  "table": "UITable",
+  "id": 145246693916401664,
+  "key": "UI_MainMenu_GamePadAttack_Title",
+  "zh": "斩击与引爆印记"
+ },
+ {
+  "table": "UITable",
+  "id": 145246693928984576,
+  "key": "UI_MainMenu_GamePadThrowMove_Title",
+  "zh": "投掷苦无 / 瞬移至苦无"
+ },
+ {
+  "table": "UITable",
+  "id": 145318893692379136,
+  "key": "UI_Speaker_GuardianAki",
+  "zh": "守护者亚纪"
+ },
+ {
+  "table": "UITable",
+  "id": 145318898427748352,
+  "key": "UI_Speaker_Izuna",
+  "zh": "饭纲"
+ },
+ {
+  "table": "UITable",
+  "id": 145318901577670656,
+  "key": "UI_Speaker_Kanae",
+  "zh": "卡娜艾"
+ },
+ {
+  "table": "UITable",
+  "id": 145318909865615360,
+  "key": "UI_Speaker_Yuki",
+  "zh": "雪"
+ },
+ {
+  "table": "UITable",
+  "id": 145318914110251008,
+  "key": "UI_Speaker_Soldier",
+  "zh": "士兵"
+ },
+ {
+  "table": "UITable",
+  "id": 145318918094839808,
+  "key": "UI_Speaker_YoungHandmaid",
+  "zh": "年轻侍女"
+ },
+ {
+  "table": "UITable",
+  "id": 145345078933577728,
+  "key": "UI_Speaker_TheDragonLord",
+  "zh": "龙主"
+ },
+ {
+  "table": "UITable",
+  "id": 145604606770012160,
+  "key": "UI_ItemPickUp_Title",
+  "zh": "拿取"
+ },
+ {
+  "table": "UITable",
+  "id": 145669050812284928,
+  "key": "UI_Area_PrincessKanaeChamber",
+  "zh": "卡娜艾公主的居室"
+ },
+ {
+  "table": "UITable",
+  "id": 145947708634423296,
+  "key": "UI_Door_Open_Title",
+  "zh": "使用钥匙"
+ },
+ {
+  "table": "UITable",
+  "id": 145962424022851584,
+  "key": "UI_ItemCheck_Title",
+  "zh": "查看"
+ },
+ {
+  "table": "UITable",
+  "id": 150706728402370560,
+  "key": "UI_Area_TheHighRealm_Desc",
+  "zh": "世间唯一真神的神殿"
+ },
+ {
+  "table": "UITable",
+  "id": 150707171752886272,
+  "key": "UI_Area_CentralConservatoryOfPrincessKanae_Desc",
+  "zh": "绯红花园 中层 · 花朵保存与培育设施"
+ },
+ {
+  "table": "UITable",
+  "id": 150707309011484672,
+  "key": "UI_Area_EastFactory3Refinery_Desc",
+  "zh": "绯红花园 中层 · 绯红之花精炼厂"
+ },
+ {
+  "table": "UITable",
+  "id": 150707596933677056,
+  "key": "UI_Area_AudienceChamber_Desc",
+  "zh": "绯红花园 顶层 · 公主御印所在之处"
+ },
+ {
+  "table": "UITable",
+  "id": 150708305997545472,
+  "key": "UI_Area_CastleWalls_Desc",
+  "zh": "绯红花园外围 · 北侧巡逻区"
+ },
+ {
+  "table": "UITable",
+  "id": 150709882967769088,
+  "key": "UI_Area_PalaceOfPrincessKanae_Desc",
+  "zh": "绯红花园 上层 · 卡娜艾公主的住所"
+ },
+ {
+  "table": "UITable",
+  "id": 150710429074538496,
+  "key": "UI_Area_CastleGateOfKaenCastle_Desc",
+  "zh": "绯红花园城墙 · 主防线"
+ },
+ {
+  "table": "UITable",
+  "id": 150713874355535872,
+  "key": "UI_Area_ResearchLab_Desc",
+  "zh": "绯红花园 下层 · 卡娜艾公主的私人研究所"
+ },
+ {
+  "table": "UITable",
+  "id": 150719498329997312,
+  "key": "UI_Area_PrincessKanaeChamber_Desc",
+  "zh": "绯红花园 顶层 · 卡娜艾公主的卧房"
+ },
+ {
+  "table": "UITable",
+  "id": 152063138474221568,
+  "key": "UI_MainMenu_AlphaNotice",
+  "zh": "本作处于测试阶段，内容可能发生变更。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 136939618236882944,
+  "key": "ITEM_96F14B9A_NAME",
+  "zh": "示例物品"
+ },
+ {
+  "table": "ItemTable",
+  "id": 136939624092131328,
+  "key": "ITEM_96F14B9A_DESC",
+  "zh": "用于确认获得弹窗的示例物品。\n名称、描述与图标可在 ItemData 中修改。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 136957895600234496,
+  "key": "ITEM_96F14B9A_P1_74BF5A",
+  "zh": "← 好看"
+ },
+ {
+  "table": "ItemTable",
+  "id": 136958007877558272,
+  "key": "ITEM_96F14B9A_P2_E2EA85",
+  "zh": "不想干活。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 136967074444468224,
+  "key": "ITEM_96F14B9A_P1_A7E530",
+  "zh": "研究日志"
+ },
+ {
+  "table": "ItemTable",
+  "id": 136967079750262784,
+  "key": "ITEM_96F14B9A_P1_90D360",
+  "zh": "9月28日"
+ },
+ {
+  "table": "ItemTable",
+  "id": 136968366294294528,
+  "key": "ITEM_96F14B9A_P2_468E90",
+  "zh": "观察记录"
+ },
+ {
+  "table": "ItemTable",
+  "id": 136968366294294529,
+  "key": "ITEM_96F14B9A_P2_127936",
+  "zh": "10月3日 · 阴"
+ },
+ {
+  "table": "ItemTable",
+  "id": 136968366294294530,
+  "key": "ITEM_96F14B9A_P2_1AD68C",
+  "zh": "每到夜里，北边的神祠方向都会传来同样的声音。靠近便会停下，退开又再度响起。\n\n第三晚我故意加重了脚步。那声音朝我这边靠近了一些。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 136968366294294531,
+  "key": "ITEM_96F14B9A_P3_E924BF",
+  "zh": "最后一页"
+ },
+ {
+  "table": "ItemTable",
+  "id": 136968366294294532,
+  "key": "ITEM_96F14B9A_P3_CDEF79",
+  "zh": "无日期"
+ },
+ {
+  "table": "ItemTable",
+  "id": 136968366294294533,
+  "key": "ITEM_96F14B9A_P3_5F779B",
+  "zh": "其余的都放在上面的工坊了。若有谁找到这本日志，切记绝不可将花瓣集中存放于一处。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 136968366294294534,
+  "key": "ITEM_96F14B9A_P3_DFA2A4",
+  "zh": "K."
+ },
+ {
+  "table": "ItemTable",
+  "id": 137016626870435841,
+  "key": "achieve_maximum_power_output_journal_p1_common_1",
+  "zh": "实现最大输出"
+ },
+ {
+  "table": "ItemTable",
+  "id": 137016626870435842,
+  "key": "achieve_maximum_power_output_journal_p1_common_2",
+  "zh": "花瓣按酒红、猩红、微红三级分类。处理方法依指定用途而异："
+ },
+ {
+  "table": "ItemTable",
+  "id": 137017341588226048,
+  "key": "achieve_maximum_power_output_journal_p1_common_3",
+  "zh": "*「在上午过去之前」一语因含义模糊而屡遭质疑。公主答道：「若还要追问是否仍是上午，那便已不是上午了。」——雪\n"
+ },
+ {
+  "table": "ItemTable",
+  "id": 137019099613970432,
+  "key": "achieve_maximum_power_output_journal_p3_common_1",
+  "zh": "一、在遮光的干燥设施中以加热线圈干燥花瓣。曝露于日光下可能导致变色，效力最多下降三成。\n二、干燥设施内部温度须维持在38℃至42℃之间。请依湿度与干燥情况，在允许范围内调节温度。\n三、以绯红之花的树皮内层编织干燥篮，确保空气充分流通。涂抹经特殊处理的根油，以防效力流失。\n四、干燥至用手捏压花瓣时沙沙作响而不碎裂为止。请将这沙沙声牢记于心。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 137019104072515584,
+  "key": "achieve_maximum_power_output_journal_p3_common_2",
+  "zh": "* 依公主指示，我们在干燥设施内播放音乐。三次对比试验显示输出并无差异，但工人的士气显著提升。\n——雪"
+ },
+ {
+  "table": "ItemTable",
+  "id": 137033367549853696,
+  "key": "achieve_maximum_power_output_journal_p2_common_1",
+  "zh": "猩红：地面城市列车与通用机械"
+ },
+ {
+  "table": "ItemTable",
+  "id": 137033370582335488,
+  "key": "achieve_maximum_power_output_journal_p2_common_2",
+  "zh": "干燥后压制成大小一致的块状，以减少运输途中的体积与湿气。装运前以两层油纸包裹每一块，并标注制作日期与具体等级。\n"
+ },
+ {
+  "table": "ItemTable",
+  "id": 137034915742957568,
+  "key": "achieve_maximum_power_output_journal_p1_common_4",
+  "zh": "献给高天界的贡品"
+ },
+ {
+  "table": "ItemTable",
+  "id": 137047176146534400,
+  "key": "bullet_necklace_item_get_p1_common_1",
+  "zh": "子弹项链"
+ },
+ {
+  "table": "ItemTable",
+  "id": 137054474302603272,
+  "key": "safety_guidelines_journal_p1_common_1",
+  "zh": "安全守则"
+ },
+ {
+  "table": "ItemTable",
+  "id": 137054474306797569,
+  "key": "safety_guidelines_journal_p1_common_2",
+  "zh": "1. <b>务必格外小心</b>，任何撞击都可能引发爆炸。\n2. 炸药箱不是椅子。<b>请勿坐在上面。</b>\n3. 箱盖<b>必须</b>始终严实扣好。\n若发现若干箱子不见踪影，可能是<b>缠缠虫</b>钻了进去，随后便会在走廊里四处游荡。回收这些「散步的箱子」时<b>请多加留意</b>，切勿惊动里头的虫子。\n\n——卡娜艾"
+ },
+ {
+  "table": "ItemTable",
+  "id": 137057910058336261,
+  "key": "ikane_journal_p1_common_1",
+  "zh": "伊兼，"
+ },
+ {
+  "table": "ItemTable",
+  "id": 137057910058336262,
+  "key": "ikane_journal_p1_common_2",
+  "zh": "感谢你派技师来修好了我们的压机。作为回礼，我已将你上次要的东西送去了。你要那么多花瓣究竟做什么用？我就不多问了，不过我承认自己很好奇。依照约定，呈交高天界的账册里我没有提起此事。\n父亲确实是个谜，这我承认，但即便是他，也不会莽撞至此。我明白你在担心什么，只是不愿看你忧心成疾。\n\n啊，你想知道我最近在忙什么。近来我把温室的树苗移到了花园里。这个春天我一直在试验新的营养配方，你猜怎么着？它们扎根比以往快了十天。\n它们真是赏心悦目，那么娇嫩鲜亮。我几乎以为它们就要开口说话了。\n\n"
+ },
+ {
+  "table": "ItemTable",
+  "id": 137063548582838272,
+  "key": "ikane_journal_p3_common_1",
+  "zh": "这座城里总有一些我照顾不到的角落，缺乏足够的阳光与养分，有些花终究会枯萎……\n\n多么讽刺。要守护一样东西，就得守在它身边；可要让它成长，又必须退后一步。\n伊兼。即便我，不，即便我们用尽一生去思索……真的能参透吗？生命这件事？\n脆弱，却又强得深不可测……\n\n你一向是我们之中最聪慧的，所以我总觉得你会给我一个答案。你那份冷静的逻辑（我一直羡慕的品质）会不会告诉我：想要守护所有人，本就是不可能的？\n\n总之，若有什么值得一说的消息，我会再联系你。后会有期，保重。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 137063553859272704,
+  "key": "ikane_journal_p3_common_2",
+  "zh": "你的，卡娜艾"
+ },
+ {
+  "table": "ItemTable",
+  "id": 137067999670517760,
+  "key": "ikane_journal_p2_common_1",
+  "zh": "可是把它们搬到户外之后，我却整日忧心。这些小家伙只熟悉蒸汽管道的温暖，能受得住这片土地的烈风吗？我反复考虑着要不要多搭些支架，或者暂时给它们罩上玻璃穹顶……\n\n烦恼了许久，一句老话忽然浮上心头：护一棵树周全，与助它生长，是截然不同的两件事。\n\n<b>护它周全……助它生长……</b>\n\n真是难题。那只与其他同类处不来的缠缠虫「京吕」，我该让它在我房里待多久？与同伴相比那么怯弱安静的雪，我该对她说些什么？还有那被过重的责任压得喘不过气的亚纪呢？"
+ },
+ {
+  "table": "ItemTable",
+  "id": 137403253849579520,
+  "key": "ITEM_0D2FC927_P1_B343C6",
+  "zh": "锋利的钢片"
+ },
+ {
+  "table": "ItemTable",
+  "id": 137403253866356736,
+  "key": "ITEM_0D2FC927_P1_7E3A83",
+  "zh": "从破损的手里剑上剥落的钢片。\n刃口仍然锋利，可作为锻造新手里剑的材料。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 138512247687168000,
+  "key": "achieve_maximum_power_output_journal_p1_common_5",
+  "zh": "- 加工 -"
+ },
+ {
+  "table": "ItemTable",
+  "id": 138512901776293888,
+  "key": "achieve_maximum_power_output_journal_p1_common_6",
+  "zh": "挑选沉重、色泽浓郁的花朵。将新鲜花瓣层叠于螺钿盒中，在上午过去之前密封。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 138512905580527616,
+  "key": "achieve_maximum_power_output_journal_p1_common_7",
+  "zh": "将其余花瓣干燥后粗粗碾碎，保留叶脉。二十四小时运转的机械（花瓣输送、加工设备与水箱）须优先供给。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 138515573879291904,
+  "key": "achieve_maximum_power_output_journal_p2_common_3",
+  "zh": "研磨成细粉。将三成分配作火药，七成用作自动人偶燃料。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 138600121799491584,
+  "key": "sheet_of_paper_item_get_p1_common_1",
+  "zh": "一张纸"
+ },
+ {
+  "table": "ItemTable",
+  "id": 138600126299979776,
+  "key": "sheet_of_paper_item_get_p1_common_2",
+  "zh": "一张触感粗糙的纸。两个人类尴尬地笑着，\n公主的手分别搭在他们肩上。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 138880130829246464,
+  "key": "bullet_necklace_item_get_p1_common_2",
+  "zh": "以绯红之花驱动的子弹，串在绳上。\n弹壳上刻着一名士兵的名字，以及「愿你平安」几个字。\n"
+ },
+ {
+  "table": "ItemTable",
+  "id": 141687953044750336,
+  "key": "ITEM_29F8C7AF_P1_B343C6",
+  "zh": "锋利的钢片"
+ },
+ {
+  "table": "ItemTable",
+  "id": 141687953132830720,
+  "key": "ITEM_29F8C7AF_P1_7E3A83",
+  "zh": "从破损的苦无上剥落的钢片。\n刃口仍然锋利，可作为锻造新苦无的材料。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 141692391436271616,
+  "key": "ITEM_305D10B4_P1_B343C6",
+  "zh": "锋利的钢片"
+ },
+ {
+  "table": "ItemTable",
+  "id": 141692391511769088,
+  "key": "ITEM_305D10B4_P1_7E3A83",
+  "zh": "从破损的手里剑上剥落的钢片。\n刃口仍然锋利，可作为锻造新手里剑的材料。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143556432773505024,
+  "key": "POPUP_Scr_PopUpTemplate_ItemGet_8E29C3_4DA749",
+  "zh": "物品名称"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143556432773505025,
+  "key": "POPUP_Scr_PopUpTemplate_ItemGet_F3DB21_ECA142",
+  "zh": "物品说明"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143557981176324096,
+  "key": "POPUP_Scr_PopUpTemplate_ItemGetJournal_3056FF",
+  "zh": "研究日志"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143557981176324098,
+  "key": "POPUP_Scr_PopUpTemplate_ItemGetJournal_B609F1",
+  "zh": "名称"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143557981176324100,
+  "key": "POPUP_Scr_PopUpTemplate_ItemGetJournal_5FE12C",
+  "zh": "说明"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143557981671251970,
+  "key": "ITEM_96F14B9A_NAME_2",
+  "zh": "研究日志"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143578285688700928,
+  "key": "sheet_of_paper_item_get_p2_common_1",
+  "zh": "就在昨天，你还是个翻过花园围墙、溜进温室偷花瓣的胆大小家伙。如今看看你，已经是我们最新的守护者之一了。\n乌博队长或许坚信你迟早会给我们惹麻烦，但我从不后悔在你身上押这一注。\n我相信你会好好守护我的城墙！\n\n恭喜你就任守护者！\n——卡娜艾\n"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143606588210405376,
+  "key": "ITEM_AD171FAF_P1_A7E530",
+  "zh": "研究日志"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143606588256542720,
+  "key": "ITEM_AD171FAF_P1_90D360",
+  "zh": "9月28日"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143606588256542721,
+  "key": "ITEM_AD171FAF_P1_27CBDE",
+  "zh": "示例物品"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143606588256542722,
+  "key": "ITEM_AD171FAF_P1_12BFDB",
+  "zh": "用于确认获得弹窗的示例物品。\n名称、描述与图标可在 ItemData 中修改。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143606588256542723,
+  "key": "ITEM_AD171FAF_P1_74BF5A",
+  "zh": "← 好看"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143606588256542724,
+  "key": "ITEM_AD171FAF_P1_1D4A40",
+  "zh": "研究日志"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143606588256542725,
+  "key": "ITEM_AD171FAF_P2_468E90",
+  "zh": "观察记录"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143606588256542726,
+  "key": "ITEM_AD171FAF_P2_127936",
+  "zh": "10月3日 · 阴"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143606588256542727,
+  "key": "ITEM_AD171FAF_P2_1AD68C",
+  "zh": "每到夜里，北边的祠堂方向都会传来同样的声音。靠近便会停下，退开又再度响起。\n\n第三晚我故意加重了脚步。那声音朝我这边靠近了一些。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143606588256542728,
+  "key": "ITEM_AD171FAF_P2_E2EA85",
+  "zh": "不想干活。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143606588256542729,
+  "key": "ITEM_AD171FAF_P2_EAA294",
+  "zh": "研究日志"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143606588256542730,
+  "key": "ITEM_AD171FAF_P3_E924BF",
+  "zh": "最后一页"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143606588256542731,
+  "key": "ITEM_AD171FAF_P3_CDEF79",
+  "zh": "无日期"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143606588256542732,
+  "key": "ITEM_AD171FAF_P3_5F779B",
+  "zh": "其余的都放在上面的工坊了。若有谁找到这本日志，切记绝不可将花瓣集中存放于一处。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143606588256542733,
+  "key": "ITEM_AD171FAF_P3_DFA2A4",
+  "zh": "K."
+ },
+ {
+  "table": "ItemTable",
+  "id": 143606588256542734,
+  "key": "ITEM_AD171FAF_P3_6E2D2E",
+  "zh": "研究日志"
+ },
+ {
+  "table": "ItemTable",
+  "id": 143589565090709504,
+  "key": "achieve_maximum_power_output_journal_p1_common_8",
+  "zh": "酒红："
+ },
+ {
+  "table": "ItemTable",
+  "id": 143590031262433280,
+  "key": "achieve_maximum_power_output_journal_p1_common_9",
+  "zh": "高效机械"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144216325926895616,
+  "key": "safety_guidelines_journal_p1_common_3",
+  "zh": "绯红之花炸药"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144219488817987584,
+  "key": "crimson_gardens_large_p1_common_1",
+  "zh": "绯红花园"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144220465017077760,
+  "key": "achieve_maximum_power_output_journal_p1_common_10",
+  "zh": "花瓣加工指南——"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144221126827917312,
+  "key": "achieve_maximum_power_output_journal_p3_common_3",
+  "zh": "作者：卡娜艾\n合著：雪、纺，以及实验室"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144221967467102208,
+  "key": "achieve_maximum_power_output_journal_p1_common_11",
+  "zh": "酒红："
+ },
+ {
+  "table": "ItemTable",
+  "id": 144224958953766912,
+  "key": "achieve_maximum_power_output_journal_p2_common_4",
+  "zh": "- 加工 -"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144225392783212544,
+  "key": "achieve_maximum_power_output_journal_p2_common_5",
+  "zh": "微红：\n火药 / 自动人偶燃料"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144226008792252416,
+  "key": "achieve_maximum_power_output_journal_p2_common_6",
+  "zh": "将燃料级粉末与日籽油混合。出货前以细目筛网过筛两遍。\n"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144226997796552704,
+  "key": "achieve_maximum_power_output_journal_p3_common_4",
+  "zh": "- 干燥 -"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144253682818473984,
+  "key": "brass_key_item_get_p1_common_1",
+  "zh": "黄铜钥匙"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144253682872999936,
+  "key": "brass_key_item_get_p1_common_2",
+  "zh": "黄铜。打磨得很光滑。用途不明。\n"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144253688908603392,
+  "key": "ITEM_96F14B9A_P2_EAA294",
+  "zh": "研究日志"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144253688908603393,
+  "key": "ITEM_96F14B9A_P3_6E2D2E",
+  "zh": "研究日志"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144678439917404160,
+  "key": "ITEM_5915C3A0_P1_127936",
+  "zh": "关于缠缠虫的生态报告"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144678440005484544,
+  "key": "ITEM_5915C3A0_P1_1AD68C",
+  "zh": "缠缠虫是世界上随处可见的小型胶质生物，通常以柔软的黑色躯体为特征。\n"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144678440005484545,
+  "key": "ITEM_5915C3A0_P2_73A38B",
+  "zh": "与其它地区的变种不同，绯红花园的缠缠虫体型相对较大，躯体格外柔软而富弹性。它们常在阳光下晒着，或蜷在花瓣之间。\n\n在迄今观察到的所有地区变种中，它们最为不设防，性情也最为温顺。它们还表现出明显的同伴意识，常聚在被群体排挤的个体周围，一直陪伴到对方重返群体为止。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144678440005484546,
+  "key": "ITEM_5915C3A0_P3_205683",
+  "zh": "这座城里总有一些我照顾不到的角落，缺乏足够的阳光与养分，有些花终究会枯萎……\n\n多么讽刺。要守护一样东西，就得守在它身边；可要让它成长，又必须退后一步。\n伊兼。即便我，不，即便我们用尽一生……真的能参透吗？生命这件事？\n脆弱，却又强得深不可测……\n\n你一向是我们之中最聪慧的，所以我总觉得你会给我一个答案。你那份冷静的逻辑（我一直羡慕的品质）会不会告诉我：想要守护所有人，本就是不可能的？\n\n总之，后会有期，保重。若有事情，我会再联系你。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144678440005484547,
+  "key": "ITEM_5915C3A0_P3_26563A",
+  "zh": "你的，卡娜艾"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144689711039856640,
+  "key": "ITEM_5915C3A0_P1_BB2DE6",
+  "zh": "它们最初被归为啃食绯红之花嫩叶与花瓣的害虫，后来在卡娜艾公主治下被重新归类为监测当地生态系统整体健康的指示物种。在保护性管理之下，其数量逐渐回升，并在各主要城市与绯红花林周边形成了稳定的栖息地。卡托莉公主的科托森区是显著的例外，该区拒绝采用这些措施。\n\n栖息环境会显著影响其体格、质感、色泽、活动规律，以及社会行为与倾向。\n"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144689967425077248,
+  "key": "ITEM_5915C3A0_P2_691538",
+  "zh": "可是把它们搬到户外之后，我却整日忧心。那只与其他同类处不来的缠缠虫「京吕」，我该让它在我房里待多久？与同伴相比那么怯弱安静的雪，我该对她说些什么？还有那被过重的责任压得喘不过气的亚纪呢？\n"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144690579558580224,
+  "key": "ITEM_5915C3A0_P3_B1EEEF",
+  "zh": "可是把它们搬到户外之后，我却整日忧心。那只与其他同类处不来的缠缠虫「京吕」，我该让它在我房里待多久？与同伴相比那么怯弱安静的雪，我该对她说些什么？还有那被过重的责任压得喘不过气的亚纪呢？\n"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144690604284002304,
+  "key": "ITEM_5915C3A0_P3_8D1CB6",
+  "zh": "可是把它们搬到户外之后，我却整日忧心。那只与其他同类处不来的缠缠虫「京吕」，我该让它在我房里待多久？与同伴相比那么怯弱安静的雪，我该对她说些什么？还有那被过重的责任压得喘不过气的亚纪呢？\n"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144695340303335424,
+  "key": "ITEM_5915C3A0_P1_5D85B8",
+  "zh": "- 概述 -"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144695481458442240,
+  "key": "ITEM_5915C3A0_P2_783417",
+  "zh": "* 食性：新鲜绯红之花\n* 外观：体型较大，躯体柔软而富弹性\n* 性情：温顺，常结成小群\n* 活动规律：昼行性，偏好向阳之处\n* 习性：喜欢躲进存放花瓣的容器或木箱中休憩。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144695541923528704,
+  "key": "ITEM_5915C3A0_P2_60A264",
+  "zh": "- 地区变种 -"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144696643746217984,
+  "key": "ITEM_5915C3A0_P2_69CFD3",
+  "zh": "* 食性：加工过的绯红之花\n* 外观：质地较为紧实，偏干\n* 性情：大体温顺，常聚集于狭窄空间\n* 活动规律：昼夜均有活动\n* 习性：喜成群躲藏在管道与工业导管之中"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144697045585707008,
+  "key": "ITEM_5915C3A0_P2_275BF9",
+  "zh": "研究日志"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144697054074978304,
+  "key": "ITEM_5915C3A0_P2_7413DD",
+  "zh": "名称"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144697060530012160,
+  "key": "ITEM_5915C3A0_P2_017168",
+  "zh": "说明"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144697065806446592,
+  "key": "ITEM_5915C3A0_P2_EA224C",
+  "zh": "物品名称"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144697834983079936,
+  "key": "ITEM_5915C3A0_P3_4319ED",
+  "zh": "* 食性：加工过的绯红之花\n* 外观：质地较为紧实，偏干\n* 性情：机敏且记仇，受冒犯时会成群报复\n* 活动规律：昼夜不定，对昼夜无明显偏好\n* 习性：成群潜伏于管道与工业导管之中"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144698393219776512,
+  "key": "ITEM_5915C3A0_P3_8202B5",
+  "zh": "青铜城塞的缠缠虫比绯红花园的更为紧实干燥，大概是因为以干燥的绯红之花为食。它们通常成群聚在阴暗的管道与导管里，安安静静，不惹事。\n\n然而一旦其中一只受了伤，情况便截然不同。消息片刻之间便传遍管道网络，随之而来的是堪称有组织的报复：爆裂管道、以滚烫蒸汽喷射它们认定的冒犯者、投掷石块，乃至封堵出口。这一变种似乎还能记住面孔。据报告，曾不慎伤到单只缠缠虫的工人，数日后在城中完全不同的区域遭到伏击。\n\n建议维护人员以最高的敬意对待它们，无论如何都不要踩到它们。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144698929331519488,
+  "key": "ITEM_5915C3A0_P4_21B6A6",
+  "zh": "在科托森区毫不留情的灭虫系统下不断演化，此区的缠缠虫练就了敏锐的感官与凌厉的防御本能。它们最显著的特征是一对细长的触角，兼作听觉器官，因形状常被误认为耳朵。\n\n它们大多独自生活，这也更便于逃避剿灭。即便如此，它们仍会以超越人类与机械感知范围的超声波彼此联络。它们严守自己的作息，在固定时段觅食，只沿固定路线移动以避开灭虫周期；对任何不循其规律靠近的陌生者，都会毫不犹豫地发动攻击。\n\n不过，若能摸清这些习性，耐心地、合着它们的步伐靠近，便会发现它们的戒备松了下来。据说极少数愿意信任某个人的个体，是所有缠缠虫中最为忠诚的。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144698964299431936,
+  "key": "ITEM_5915C3A0_P4_EA891C",
+  "zh": "* 食性：绯红之花的废料\n* 外观：躯体纤细，触角细长\n* 性情：极度警觉，受威胁时富有攻击性\n* 活动规律：夜行性，多为独居\n* 习性：在城市结构与隐蔽空间中穿行，避开察觉"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144698989289095168,
+  "key": "ITEM_5915C3A0_P4_5D4034",
+  "zh": "与其它地区的变种不同，这里的缠缠虫体色苍白，会在黑暗中泛出微光。这种异样的外表被认为源自两个因素：湖水独特的成分，以及专为梦公主的城堡加工的绯红之花。据说它们的光晕对观望者有一种奇异的安抚作用，其原因至今不明。\n\n人们常见它们漂在水面上，甚至一边漂浮一边入睡。这或许是因为躯体密度低，或是拥有特殊的浮力器官，但两种推测都尚未得到证实。想解剖尸体进一步查证也无从下手——它们如同幽灵，死后不留残骸。\n\n尽管外表温和，它们却带有剧毒。哪怕只是短暂接触也会带来剧痛。湖畔的管理者强烈建议佩戴有色护目镜以抵御那光晕的诱惑，并且无论如何都不要触碰它们。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144698992590012416,
+  "key": "ITEM_5915C3A0_P4_2255A1",
+  "zh": "* 食性：漂浮的绯红花瓣\n* 外观：苍白近乎半透明，带有微弱的生物荧光\n* 性情：极为迟缓，但触之剧毒\n* 活动规律：无明显昼夜节律\n* 习性：漂浮于水面，常在漂流中入睡"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144699154116853760,
+  "key": "ITEM_5915C3A0_P2_ADAA10",
+  "zh": "绯红花园"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144699501614940160,
+  "key": "ITEM_5915C3A0_P3_DCEAA8",
+  "zh": "青铜城塞"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144699561836756992,
+  "key": "ITEM_5915C3A0_P4_B38587",
+  "zh": "科托森区"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144699592279015424,
+  "key": "ITEM_5915C3A0_P5_B1C229",
+  "zh": "湖泊"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144701310471454720,
+  "key": "ITEM_5915C3A0_P5_D8407F",
+  "zh": "无论身处何地、栖息于何种环境，缠缠虫总会在七位公主身边异常密集地聚集。\n\n当缠缠虫望见某位公主，便会不顾平日的行为规律，本能地朝她靠近。这种吸引既无明显的食物诱因，也无外部影响。\n\n部分记录显示，整群个体曾同时作出反应，包括藏在水面之下、或远在管道深处的个体。\n\n此行为的原因至今不明，有人推测缠缠虫会被公主身上散发的某种能量或生命力所吸引。"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144701314225356800,
+  "key": "ITEM_5915C3A0_P5_837CDA",
+  "zh": "食性：湖周发现的微小有机物与水生植物\n外观：躯体苍白近乎半透明，带微弱生物荧光\n性情：温顺，对外界刺激反应迟缓\n活动规律：无明显昼夜节律\n习性：漂浮于水面，常在漂流中入睡"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144701320407760896,
+  "key": "ITEM_5915C3A0_P5_588731",
+  "zh": "- 共同行为 -"
+ },
+ {
+  "table": "ItemTable",
+  "id": 144985584927981568,
+  "key": "ITEM_5915C3A0_P6_4FC221",
+  "zh": "撰文：雪、绮琉\n绘图：卡娜艾"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060736,
+  "key": "shuriken_stack_popup_p1_common_1",
+  "zh": "印记叠加"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060737,
+  "key": "shuriken_stack_popup_p1_keyboard_1",
+  "zh": "印记最多可叠加<color=yellow>三层。</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060738,
+  "key": "shuriken_stack_popup_p1_keyboard_2",
+  "zh": "每层都会提升<color=yellow>引爆伤害。</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060739,
+  "key": "shuriken_stack_popup_p1_gamepad_1",
+  "zh": "印记最多可叠加<color=yellow>三层。</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060740,
+  "key": "shuriken_stack_popup_p1_gamepad_2",
+  "zh": "每层都会提升<color=yellow>引爆伤害。</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060741,
+  "key": "kunai_teleport_popup_p1_common_1",
+  "zh": "苦无瞬移"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060742,
+  "key": "kunai_teleport_popup_p1_keyboard_1",
+  "zh": "{Key:Throw} 朝光标方向投掷<color=yellow>苦无</color>。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060743,
+  "key": "kunai_teleport_popup_p1_keyboard_2",
+  "zh": "{Key:ShurikenMove} 瞬移至钉在目标上的<color=yellow>苦无</color>。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060746,
+  "key": "kunai_teleport_popup_p1_gamepad_3",
+  "zh": "{Key:GP_Throw&ShurikenMove} 瞬移至钉在目标上的<color=yellow>苦无</color>。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060747,
+  "key": "kunai_teleport_popup_p2_keyboard_1",
+  "zh": "{Key:ShurikenCancel} <color=yellow>收回</color>已钉住的苦无。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060748,
+  "key": "kunai_teleport_popup_p2_gamepad_1",
+  "zh": "{Key:ShurikenCancel} <color=yellow>收回</color>已钉住的苦无。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060749,
+  "key": "kunai_teleport_canvas_notice_p1_keyboard_1",
+  "zh": "{Key:Throw} 投掷苦无"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060750,
+  "key": "kunai_teleport_canvas_notice_p1_gamepad_1",
+  "zh": "{Key:Throw&ShurikenMove} 投掷苦无"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060751,
+  "key": "kunai_teleport_canvas_notice_p1_keyboard_2",
+  "zh": "{Key:ShurikenMove} 苦无瞬移"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060752,
+  "key": "kunai_teleport_canvas_notice_p1_gamepad_2",
+  "zh": "{Key:Throw&ShurikenMove} 苦无瞬移"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060753,
+  "key": "stamina_popup_p1_common_1",
+  "zh": "精力"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060754,
+  "key": "stamina_popup_p1_keyboard_1",
+  "zh": "苦无瞬移会<color=yellow>消耗精力。</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060755,
+  "key": "stamina_popup_p1_keyboard_2",
+  "zh": "精力不足时无法<color=yellow>瞬移</color>。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060756,
+  "key": "stamina_popup_p1_gamepad_1",
+  "zh": "苦无瞬移会<color=yellow>消耗精力。</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060757,
+  "key": "stamina_popup_p1_gamepad_2",
+  "zh": "精力不足时无法<color=yellow>瞬移</color>。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060758,
+  "key": "stamina_popup_p2_keyboard_1",
+  "zh": "{Key:Attack} 攻击敌人以<color=yellow>恢复精力。</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 37505186611060759,
+  "key": "stamina_popup_p2_gamepad_1",
+  "zh": "{Key:GP_Attack} 攻击敌人以<color=yellow>恢复精力</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 136968366231379968,
+  "key": "POPUP_Scr_PopUpTemplate_Journal_D1633E_0676CA",
+  "zh": "研究日志"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 136968366231379970,
+  "key": "POPUP_Scr_PopUpTemplate_Journal_E2C288_7763A4",
+  "zh": "名称"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 136968366231379972,
+  "key": "POPUP_Scr_PopUpTemplate_Journal_76620C_625F34",
+  "zh": "说明"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 136968366407540738,
+  "key": "kunai_teleport_popup_p2_common_1",
+  "zh": "收回苦无"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 136968366411735040,
+  "key": "stamina_popup_p2_common_1",
+  "zh": "恢复精力"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 141066026890551296,
+  "key": "stamina_climb_world_notice_p1_common_1",
+  "zh": "{Key:Attack} 斩击敌人以恢复精力"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 142152964657635328,
+  "key": "normal_attack_world_notice_p1_common_1",
+  "zh": "{Key:Attack} 斩击"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 142444094282182656,
+  "key": "wall_climb_world_notice_p1_common_1",
+  "zh": "{Key:Jump} 跳跃攀墙"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 142870199451430912,
+  "key": "move_horizontal_world_notice_p1_common_1",
+  "zh": "{Key:Horizontal:negative}{Key:Horizontal:positive} 左右移动"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 142870960432394240,
+  "key": "wall_climb_world_notice_p2_common_1",
+  "zh": "{Key:Vertical:positive}{Key:Vertical:negative} 上下移动"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143118509863329792,
+  "key": "NOTICE_Scr_WorldNotice_Scene_Dev_Tutorial_Interactive_020BF8_TEXT",
+  "zh": "{Key:Interactive} 互动"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143124991434547200,
+  "key": "shuriken_dash_attack_popup_p1_common_1",
+  "zh": "标记强击"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143124991459713024,
+  "key": "shuriken_dash_attack_popup_p1_keyboard_1",
+  "zh": "{Key:Throw} 朝敌人投掷<color=yellow>苦无</color>。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143124991459713025,
+  "key": "shuriken_dash_attack_popup_p1_gamepad_1",
+  "zh": "{Key:GP_Throw&ShurikenMove} 朝敌人投掷<color=yellow>苦无</color>。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143124991459713026,
+  "key": "shuriken_dash_attack_popup_p1_keyboard_2",
+  "zh": "{Key:ShurikenMove} 瞬移至敌人身上以<color=yellow>附加印记。</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143124991459713027,
+  "key": "shuriken_dash_attack_popup_p1_gamepad_2",
+  "zh": "{Key:GP_Throw&ShurikenMove} 瞬移至敌人身上以<color=yellow>附加印记。</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143124991476490240,
+  "key": "shuriken_dash_attack_popup_p2_common_1",
+  "zh": "标记强击"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143124991476490241,
+  "key": "shuriken_dash_attack_popup_p2_keyboard_1",
+  "zh": "{Key:DashAttack} 在印记的<color=yellow>引爆范围</color>内斩击即可引爆。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143124991476490242,
+  "key": "shuriken_dash_attack_popup_p2_gamepad_1",
+  "zh": "{Key:GP_Attack} 在印记的<color=yellow>引爆范围</color>内斩击即可引爆。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143124991476490243,
+  "key": "shuriken_dash_attack_popup_p3_common_1",
+  "zh": "标记强击"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143124991476490244,
+  "key": "shuriken_dash_attack_popup_p3_keyboard_1",
+  "zh": "在引爆范围之外无法引爆印记。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143124991476490245,
+  "key": "shuriken_dash_attack_popup_p3_gamepad_1",
+  "zh": "在引爆范围之外无法引爆印记。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143128832636870656,
+  "key": "just_dash_popup_p1_common_1",
+  "zh": "完美闪避"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143128832645259264,
+  "key": "just_dash_popup_p1_keyboard_1",
+  "zh": "{Key:Dash} 在即将受击时冲刺，即可发动<color=yellow>完美闪避。</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143128832645259265,
+  "key": "just_dash_popup_p1_gamepad_1",
+  "zh": "{Key:GP_Dash} 在即将受击时冲刺，即可发动<color=yellow>完美闪避。</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143128832645259266,
+  "key": "just_dash_popup_p1_keyboard_2",
+  "zh": "完美闪避成功时会<color=yellow>完全恢复精力。</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143128832645259267,
+  "key": "just_dash_popup_p1_gamepad_2",
+  "zh": "完美闪避成功时会<color=yellow>完全恢复精力。</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143129011955949568,
+  "key": "explosive_shuriken_popup_p1_common_1",
+  "zh": "爆炸苦无"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143129011968532480,
+  "key": "explosive_shuriken_popup_p1_keyboard_1",
+  "zh": "{Key:SkillSlot1} 消耗<color=yellow>精力</color>投掷爆炸苦无。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143129011968532481,
+  "key": "explosive_shuriken_popup_p1_gamepad_1",
+  "zh": "{Key:GP_SkillSlot1} 消耗<color=yellow>精力</color>投掷爆炸苦无。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143129011968532482,
+  "key": "explosive_shuriken_popup_p1_keyboard_2",
+  "zh": "苦无钉住后<color=yellow>会稍作延迟再爆炸</color>，伤害周围的敌人。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143129011968532483,
+  "key": "explosive_shuriken_popup_p1_gamepad_2",
+  "zh": "苦无钉住后<color=yellow>会稍作延迟再爆炸</color>，伤害周围的敌人。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143129174799802368,
+  "key": "assassinate_popup_p1_common_1",
+  "zh": "暗杀"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143129174808190976,
+  "key": "assassinate_popup_p1_keyboard_1",
+  "zh": "{Key:GP_Attack} 从背后突袭未察觉的敌人，将其暗杀。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143129174808190977,
+  "key": "assassinate_popup_p1_gamepad_1",
+  "zh": "{Key:GP_Attack} 从背后攻击未察觉的敌人以<color=yellow>将其暗杀。</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143129174808190978,
+  "key": "assassinate_popup_p1_keyboard_2",
+  "zh": "在敌人背后停留过久会被对方察觉。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143129174808190979,
+  "key": "assassinate_popup_p1_gamepad_2",
+  "zh": "在敌人背后停留过久会被对方察觉。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143176350021890048,
+  "key": "shuriken_dash_attack_world_notice_p1_keyboard_1",
+  "zh": "{Key:Throw} 朝敌人投掷苦无"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143176406003265536,
+  "key": "shuriken_dash_attack_world_notice_p2_keyboard_1",
+  "zh": "{Key:ShurikenMove} 瞬移以附加印记"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143176459560333312,
+  "key": "shuriken_dash_attack_world_notice_p3_keyboard_1",
+  "zh": "{Key:DashAttack} 斩击以引爆印记"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143176625277284352,
+  "key": "turret_world_notice_p1_keyboard_1",
+  "zh": "{Key:Throw} 朝敌人投掷苦无"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143176656520654848,
+  "key": "turret_world_notice_p2_keyboard_1",
+  "zh": "{Key:ShurikenMove} 瞬移至敌人"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143179940186730496,
+  "key": "soul_recovery_popup_p1_keyboard_1",
+  "zh": "受击时，你的<color=yellow>灵魂碎片</color>会飞入强敌体内。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143181554834386944,
+  "key": "soul_recovery_popup_p1_keyboard_2",
+  "zh": "若在没有灵魂碎片时再次受到伤害，你将<color=yellow>死亡。</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143184725895983104,
+  "key": "shuriken_dash_attack_canvas_notice_p1_keyboard_2",
+  "zh": "{Key:ShurikenMove} 瞬移以附加印记"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143184781227241472,
+  "key": "shuriken_dash_attack_canvas_notice_p1_keyboard_3",
+  "zh": "{Key:DashAttack} 斩击以引爆印记"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143185379481792512,
+  "key": "just_dash_canvas_notice_p1_common_1",
+  "zh": "在最后一刻闪避即可发动完美闪避。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642628227072,
+  "key": "kunai_teleport_world_notice_p1_keyboard_1",
+  "zh": "{Key:Throw} 朝敌人投掷苦无"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642657587200,
+  "key": "kunai_teleport_world_notice_p1_gamepad_1",
+  "zh": "{Key:GP_Throw&ShurikenMove} 朝敌人投掷苦无"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642741473280,
+  "key": "shuriken_dash_attack_world_notice_p1_gamepad_1",
+  "zh": "{Key:GP_Throw&ShurikenMove} 朝敌人投掷苦无"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642741473281,
+  "key": "shuriken_dash_attack_world_notice_p2_gamepad_1",
+  "zh": "{Key:GP_Throw&ShurikenMove} 瞬移以附加印记"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642741473282,
+  "key": "shuriken_dash_attack_world_notice_p3_gamepad_1",
+  "zh": "{Key:GP_Attack} 瞄准并斩击以引爆印记"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642745667584,
+  "key": "shuriken_dash_attack_canvas_notice_p1_keyboard_1",
+  "zh": "{Key:Throw} 朝敌人投掷苦无"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642745667585,
+  "key": "shuriken_dash_attack_canvas_notice_p1_gamepad_1",
+  "zh": "{Key:GP_Throw&ShurikenMove} 朝敌人投掷苦无"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642745667586,
+  "key": "shuriken_dash_attack_canvas_notice_p1_gamepad_2",
+  "zh": "{Key:GP_Throw&ShurikenMove} 瞬移以附加印记"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642745667587,
+  "key": "shuriken_dash_attack_canvas_notice_p1_gamepad_3",
+  "zh": "{Key:GP_Attack} 斩击以引爆印记"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642749861888,
+  "key": "just_dash_world_notice_p1_keyboard_1",
+  "zh": "{Key:Dash} 冲刺"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642749861889,
+  "key": "just_dash_world_notice_p1_gamepad_1",
+  "zh": "{Key:GP_Dash} 冲刺"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642775027712,
+  "key": "stamina_climb_world_notice_p2_common_1",
+  "zh": "攀墙"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642775027713,
+  "key": "dash_world_notice_p1_common_1",
+  "zh": "{Key:Dash} 冲刺"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642779222016,
+  "key": "double_jump_world_notice_p1_common_1",
+  "zh": "{Key:Jump} 二段跳"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642779222017,
+  "key": "down_jump_world_notice_p1_common_1",
+  "zh": "{Key:Vertical:negative}{Key:+}{Key:Jump} 向下穿过"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642783416320,
+  "key": "jump_world_notice_p1_common_1",
+  "zh": "{Key:Jump} 跳跃"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642795999232,
+  "key": "wall_jump_world_notice_p1_common_1",
+  "zh": "{Key:Jump} 蹬墙跳"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642795999233,
+  "key": "turret_world_notice_p1_gamepad_1",
+  "zh": "{Key:GP_Throw&ShurikenMove} 朝敌人投掷苦无"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143205642795999234,
+  "key": "turret_world_notice_p2_gamepad_1",
+  "zh": "{Key:GP_Throw&ShurikenMove} 瞬移至敌人"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143556432735756288,
+  "key": "POPUP_Scr_PopUpTemplate_ItemGet_3438CF_710229",
+  "zh": "获得收藏品"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143556433171963904,
+  "key": "POPUP_Scr_PopUpTemplate_ItemGetLarge_267734_A3A158",
+  "zh": "获得收藏品"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143556433171963905,
+  "key": "POPUP_Scr_PopUpTemplate_ItemGetLarge_72407F_AB07AB",
+  "zh": "物品名称"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143556433373290496,
+  "key": "POPUP_Scr_PopUpTemplate_SkillGet_EC76C9_F98EDD",
+  "zh": "新技能"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143556433373290497,
+  "key": "POPUP_Scr_PopUpTemplate_SkillGet_1D20CA_C482E4",
+  "zh": "技能名称"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143556433373290498,
+  "key": "",
+  "zh": "技能说明"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143557981125992448,
+  "key": "POPUP_Scr_PopUpTemplate_ItemGetJournal_BDAE57",
+  "zh": "获得收藏品"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143557981176324101,
+  "key": "POPUP_Scr_PopUpTemplate_ItemGetJournal_08D0CB",
+  "zh": "物品名称"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143598191897468928,
+  "key": "kurori_letter_popup_p1_common_1",
+  "zh": "真是可惜。那孩子的忠诚用错了地方。\n\n龙主赞许你的努力，\n并吩咐我将此物交给你，\n以备你前路艰险。\n\n这枚苦无以「圣玉」打造，此材质\n能够汲取周围的能量。\n\n在卡娜艾公主的花园中，\n它会吸收绯红之花的爆裂之力，\n染上绯红的色泽。\n\n愿他的祝福与你同在。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143958963089563648,
+  "key": "",
+  "zh": "苦无瞬移"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143958963106340864,
+  "key": "",
+  "zh": "精力"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143958963106340865,
+  "key": "",
+  "zh": "印记攻击"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143958963106340866,
+  "key": "",
+  "zh": "印记叠加"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143958963106340867,
+  "key": "",
+  "zh": "瞬间闪避"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143958963106340868,
+  "key": "",
+  "zh": "暗杀"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143958963106340869,
+  "key": "",
+  "zh": "灵魂回收"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 143958963106340870,
+  "key": "",
+  "zh": "爆炸苦无"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 144012956396072960,
+  "key": "soul_recovery_popup_p1_gamepad_1",
+  "zh": "受击时，你的<color=yellow>灵魂碎片</color>会飞入强敌体内。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 144013203503493120,
+  "key": "soul_recovery_popup_p1_gamepad_2",
+  "zh": "若在没有灵魂碎片时再次受到伤害，你将<color=yellow>死亡。</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 144265283437060096,
+  "key": "soul_flame_popup_p1_common_1",
+  "zh": "灵魂之焰"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 144265283495780352,
+  "key": "soul_flame_popup_p1_common_2",
+  "zh": "触碰灵魂之焰即可<color=yellow>保存进度。</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 144265283495780353,
+  "key": "soul_flame_popup_p1_common_3",
+  "zh": "死亡后，你会在<color=yellow>最后触碰的灵魂之焰</color>处重生。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 144265283499974656,
+  "key": "soul_flame_popup_p2_common_1",
+  "zh": "灵魂之焰"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 144265283499974657,
+  "key": "soul_flame_popup_p2_common_2",
+  "zh": "触碰灵魂之焰可<color=yellow>提升移动速度。</color>"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 144265283499974658,
+  "key": "soul_flame_popup_p2_common_3",
+  "zh": "击败敌人以填充<color=yellow>灵魂之焰能量</color>，以维持速度加成。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 144569648785907712,
+  "key": "soul_recovery_popup_p1_common_1",
+  "zh": "夺回灵魂"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 144569648823656448,
+  "key": "soul_recovery_popup_p2_common_1",
+  "zh": "夺回灵魂"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 144569648823656449,
+  "key": "soul_recovery_popup_p2_common_2",
+  "zh": "<color=yellow>击败</color>持有你灵魂碎片的敌人，将它夺回。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 144569648823656450,
+  "key": "soul_recovery_popup_p2_common_3",
+  "zh": "夺回灵魂碎片后可再承受<color=yellow>一次</color>攻击。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 145349437083869184,
+  "key": "NOTICE_Scr_WorldNotice_Door_NoKey_TEXT",
+  "zh": "锁住了。<br>看来需要钥匙。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 149734062063005696,
+  "key": "POPUP_Scr_Tutorial_KunaiTeleport_8E6A8F_P1_F37AAA",
+  "zh": "投掷苦无"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 149734470420443136,
+  "key": "POPUP_Scr_Tutorial_KunaiTeleport_5E0A7C_P1_5488FC_GPITEM0",
+  "zh": "{Key:GP_RightStick} 瞄准方向。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 149734576427282432,
+  "key": "POPUP_Scr_Tutorial_KunaiTeleport_E3D268_P1_5488FC_GPITEM1",
+  "zh": "{Key:GP_Throw&ShurikenMove} 朝瞄准方向投掷<color=yellow>苦无</color>。"
+ },
+ {
+  "table": "TutorialTable",
+  "id": 149737517229977600,
+  "key": "POPUP_Scr_Tutorial_KunaiTeleport_730C93_P1_5488FC_ITEM0",
+  "zh": "{Key:Throw} 朝光标方向投掷<color=yellow>苦无</color>。"
+ },
+ {
+  "table": "BarkTable",
+  "id": 143874185292144640,
+  "key": "DLG_Bark_Kanae_Lv012_Rifleman1_Panic_70BFDF_DIALOGUE",
+  "zh": "<size=30><shake>等、<waitfor=0.3>等等……处刑者？！为什么……！<waitfor=1.5>"
+ },
+ {
+  "table": "BarkTable",
+  "id": 143874185304727552,
+  "key": "DLG_Bark_Kanae_Lv012_Rifleman1_Panic_C12D2F_DIALOGUE",
+  "zh": "<shake>退、<waitfor=0.3>退后……！<waitfor=1.5>"
+ },
+ {
+  "table": "BarkTable",
+  "id": 143874192548290560,
+  "key": "DLG_Bark_Kanae_Lv012_Rifleman2_Panic_A57375_DIALOGUE",
+  "zh": "咦……？<waitfor=0.3>他、他们说<waitfor=0.3>处刑者已经死了啊……！<waitfor=1.5>"
+ },
+ {
+  "table": "BarkTable",
+  "id": 143874192548290561,
+  "key": "DLG_Bark_Kanae_Lv012_Rifleman2_Panic_20EE91_DIALOGUE",
+  "zh": "<size=30><shake>怎、<waitfor=0.4>怎么回事！<waitfor=1.5>"
+ },
+ {
+  "table": "BarkTable",
+  "id": 143874195970842624,
+  "key": "DLG_Bark_RifleMan_Spawn_Go_4D8C2E_DIALOGUE",
+  "zh": "全体单位，<waitfor=0.3> {impact s=0.28 t=1}<size=30>开始<waitfor=0.3>{impact s=0.28 t=1}行动！"
+ },
+ {
+  "table": "BarkTable",
+  "id": 144950874562576384,
+  "key": "DLG_Bark_Kanae_Lv012_Rifleman2_Panic1_ED7916_DIALOGUE",
+  "zh": "<shake>呜噫——！<waitfor=1.5>"
+ },
+ {
+  "table": "BarkTable",
+  "id": 144953789536747520,
+  "key": "DLG_Bark_RifleMan_Spawn_Go1_107528_DIALOGUE",
+  "zh": "{impact s=0.28 t=1}<size=30>保持阵形！"
+ },
+ {
+  "table": "BarkTable",
+  "id": 144997021100531712,
+  "key": "DLG_Bark_Kanae_Lv006_Handmaid_3A8807_DIALOGUE",
+  "zh": "<shake>继续走……<waitfor=0.4>继续走……<waitfor=2.5>"
+ },
+ {
+  "table": "BarkTable",
+  "id": 144997021796786176,
+  "key": "DLG_Bark_RifleMan_Go_AE969E_DIALOGUE",
+  "zh": "上！"
+ },
+ {
+  "table": "BarkTable",
+  "id": 262241822654464,
+  "key": "DLG_Bark_Kanae_Lv006_Handmaid_3A8807_NAME",
+  "zh": "年轻侍女"
+ },
+ {
+  "table": "BarkTable",
+  "id": 262606777434112,
+  "key": "DLG_Bark_Kanae_Lv012_Rifleman2_Panic_F64780_DIALOGUE",
+  "zh": "<shake><color=#676767>我们完了……<waitfor=0.5>全完了……！"
+ },
+ {
+  "table": "BarkTable",
+  "id": 356252101107712,
+  "key": "DLG_Bark_Kanae_Lv012_Researcher_Talk_17F494_DIALOGUE",
+  "zh": "损失评估结果已经送到了，雪小姐。<waitfor=0.5><br>报告显示我们损失了<color=#E3363E>全城兵力的三成。"
+ },
+ {
+  "table": "BarkTable",
+  "id": 356252193382400,
+  "key": "DLG_Bark_Kanae_Lv012_Researcher_Talk_114FC9_DIALOGUE",
+  "zh": "是的，我会在一小时内整理好呈给公主。"
+ },
+ {
+  "table": "BarkTable",
+  "id": 356252193382401,
+  "key": "DLG_Bark_Kanae_Lv012_Researcher_Talk_63BEB5_DIALOGUE",
+  "zh": "……啊，<waitfor=0.4>雪小姐。<waitfor=0.4>关于令兄的事……"
+ },
+ {
+  "table": "BarkTable",
+  "id": 356252193382402,
+  "key": "DLG_Bark_Kanae_Lv012_Researcher_Talk_ADD9EE_DIALOGUE",
+  "zh": "……哦，<waitfor=0.2>呃，<waitfor=0.2>当然。<waitfor=0.5>我先去核对去年冬天的库存。"
+ },
+ {
+  "table": "BarkTable",
+  "id": 356252906414080,
+  "key": "DLG_Bark_Kanae_Lv012_Yuki_Talk_1F1A46_DIALOGUE",
+  "zh": "……我来计算修缮需要多少朵花<waitfor=0.5>，再把数目送往应急仓库。"
+ },
+ {
+  "table": "BarkTable",
+  "id": 356252906414081,
+  "key": "DLG_Bark_Kanae_Lv012_Yuki_Talk_E07028_DIALOGUE",
+  "zh": "在此期间，能麻烦你清点木材与黄铜库存，并记下短缺的部分吗？"
+ },
+ {
+  "table": "BarkTable",
+  "id": 356252910608384,
+  "key": "DLG_Bark_Kanae_Lv012_Yuki_Talk_6F3EA0_DIALOGUE",
+  "zh": "……"
+ },
+ {
+  "table": "BarkTable",
+  "id": 356252910608385,
+  "key": "DLG_Bark_Kanae_Lv012_Yuki_Talk_292F3B_DIALOGUE",
+  "zh": "谢谢你还惦念着他。<waitfor=0.2>但现在……<waitfor=0.2>我想为公主<waitfor=0.2>和这座城堡尽一份力。"
+ },
+ {
+  "table": "BarkTable",
+  "id": 1463789533782016,
+  "key": "DLG_Bark_Kanae_Lv012_Yuki_Talk_1F1A46_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "BarkTable",
+  "id": 2154129869758464,
+  "key": "DLG_Bark_Kanae_Lv012_Yuki_Talk_E07028_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "BarkTable",
+  "id": 2154224430342144,
+  "key": "DLG_Bark_Kanae_Lv012_Yuki_Talk_6F3EA0_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "BarkTable",
+  "id": 2154255296225280,
+  "key": "DLG_Bark_Kanae_Lv012_Yuki_Talk_292F3B_NAME",
+  "zh": "雪"
+ },
+ {
+  "table": "BarkTable",
+  "id": 3964148252663808,
+  "key": "DLG_Bark_Kanae_Lv021_Rifleman2_Reaper_F0EC99_DIALOGUE",
+  "zh": "<shake><color=#676767>那、<waitfor=0.3>那是处刑者……？"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3664764928,
+  "key": "REPORT_C771B8_TITLE",
+  "zh": "紧急通报"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3673153536,
+  "key": "REPORT_C771B8_ORIGIN",
+  "zh": "绯红花园前哨 / 城墙巡逻一队"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3673153537,
+  "key": "REPORT_C771B8_BODY",
+  "zh": "目击高天界处刑者「饭纲」现身。<waitfor=0.5>\n\n最初发现于东北城墙桥。"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3673153538,
+  "key": "REPORT_5B7278_TITLE",
+  "zh": "状况报告"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347840,
+  "key": "REPORT_5B7278_ORIGIN",
+  "zh": "绯红花园前哨 / 城墙巡逻一队"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347841,
+  "key": "REPORT_5B7278_BODY",
+  "zh": "全城已发布警报。<waitfor=0.5>警戒等级提升。"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347842,
+  "key": "REPORT_9C1AEE_TITLE",
+  "zh": "状况报告"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347843,
+  "key": "REPORT_9C1AEE_ORIGIN",
+  "zh": "绯红花园前哨 / 城内巡逻二队"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347844,
+  "key": "REPORT_9C1AEE_BODY",
+  "zh": "处刑者已击溃城墙守卫。<waitfor=0.5>进入东区，<waitfor=0.5>第三花瓣加工厂。"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347845,
+  "key": "REPORT_A4CC90_TITLE",
+  "zh": "状况报告"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347846,
+  "key": "REPORT_A4CC90_ORIGIN",
+  "zh": "绯红花园前哨 / 瞭望哨"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347847,
+  "key": "REPORT_A4CC90_BODY",
+  "zh": "处刑者与卡娜艾公主接触。<waitfor=0.5>随后于第八平台上方交战，处刑者坠落。<waitfor=0.5>推定死亡。"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347848,
+  "key": "REPORT_7093EC_TITLE",
+  "zh": "状况更新"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347849,
+  "key": "REPORT_7093EC_ORIGIN",
+  "zh": "绯红花园前哨 / 情报部"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347850,
+  "key": "REPORT_7093EC_BODY",
+  "zh": "确认处刑者存活并保持活动。<waitfor=0.5>已经由中央研究区进入城内。"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347851,
+  "key": "REPORT_LABEL_FROM",
+  "zh": "已发报"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347852,
+  "key": "REPORT_LABEL_REMAIN",
+  "zh": "剩余兵力"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347853,
+  "key": "REPORT_LABEL_NONE",
+  "zh": "无"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347854,
+  "key": "REPORT_LABEL_UNIT",
+  "zh": "名"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347855,
+  "key": "REPORT_BE7E09_TITLE",
+  "zh": "紧急通报"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347856,
+  "key": "REPORT_BE7E09_ORIGIN",
+  "zh": "绯红花园前哨 / 瞭望哨"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347857,
+  "key": "REPORT_BE7E09_BODY",
+  "zh": "处刑者已击破最后防线<waitfor=0.5>潜入顶层谒见厅。"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347858,
+  "key": "REPORT_6424D5_TITLE",
+  "zh": "最终报告"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347859,
+  "key": "REPORT_6424D5_ORIGIN",
+  "zh": "绯红花园前哨 / 瞭望哨"
+ },
+ {
+  "table": "ReportTable",
+  "id": 3677347860,
+  "key": "REPORT_6424D5_BODY",
+  "zh": "发光体，<waitfor=0.5>疑为公主之魂，<waitfor=0.5>被处刑者吸收。<waitfor=0.5><br>卡娜艾公主：<waitfor=0.5>推定死亡。"
+ }
+]
