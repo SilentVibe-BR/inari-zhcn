@@ -1,16 +1,13 @@
 # INARI: The Seven Daughters 简体中文补丁
 
-Steam 游戏 [INARI: The Seven Daughters](https://store.steampowered.com/app/5573140/)（AppID 5573140）的非官方简体中文汉化。游戏本身只内置英文和韩文，本补丁把全部 967 条文本译成简体中文。
+Steam 游戏 [INARI: The Seven Daughters](https://store.steampowered.com/app/5573140/)（AppID 5573140）的非官方简体中文汉化。
+
+## 免责声明
+
+本项目是非官方粉丝汉化，与 1HP STUDIO、Devolver Digital 无关，未获其授权或认可。仓库不含任何游戏美术、音频、字体或原始文本资源；生成的补丁仅供已购买游戏的玩家在本地使用。请勿将生成的 bundle 用于分发或商业用途。若版权方提出异议，仓库将立即停止维护。
 
 > 仓库只包含**译文文本与构建脚本**，不包含任何游戏资源。补丁文件由脚本从你自己已购买的游戏文件中生成。
 
-## 特性
-
-- 覆盖主菜单、设置、操作提示、UI、物品、教程、文献、角色对白、旁白、章节标题、说话人名字，共 **967 条**
-- 保留游戏原有的逐字显示、抖动、闪光、变色、震屏等富文本标签，演出效果与原版一致
-- 术语与人名统一（见文末对照表），对白按场景语气处理，不是逐词直译
-- 三种难度、存档界面、区域名全部本地化
-- 附带卸载脚本，随时可还原
 
 ## 前置条件
 
@@ -69,7 +66,7 @@ Steam 游戏 [INARI: The Seven Daughters](https://store.steampowered.com/app/557
 | `localization-string-tables-korean(ko)_...` | 六张 StringTable |
 | `localization-assets-korean(ko)_...` | TMP 字体资源 |
 
-三个关键点：
+请注意：
 
 1. **顶替韩文语言槽。** 新增独立 locale 需要重建 Addressables catalog，不可行；因此把韩文表的内容整体替换为中文、把 Locale 的 `m_LocaleName` 改成「简体中文」。语言列表里看到的「简体中文」实际占用的是原韩文槽位——这是刻意的取舍，不是 bug。
 
@@ -122,9 +119,6 @@ tools/uninstall.ps1    卸载还原
 - 游戏更新后 bundle 结构可能变化，`build_patch.py` 会明确报错而不是产出坏包
 - Steam「验证游戏文件完整性」会覆盖补丁，重新执行安装脚本即可
 
-## 免责声明
-
-本项目是非官方粉丝汉化，与 1HP STUDIO、Devolver Digital 无关，未获其授权或认可。仓库不含任何游戏美术、音频、字体或原始文本资源；生成的补丁仅供已购买游戏的玩家在本地使用。请勿将生成的 bundle 用于分发或商业用途。若版权方提出异议，仓库将立即停止维护。
 
 ## 许可证
 
