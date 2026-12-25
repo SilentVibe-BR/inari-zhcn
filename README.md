@@ -1,6 +1,7 @@
-# INARI: The Seven Daughters 简体中文补丁（最新补丁v1.2.0）
+# INARI: The Seven Daughters 简体中文补丁
 
 Steam 游戏 [INARI: The Seven Daughters](https://store.steampowered.com/app/5573140/)（AppID 5573140）的非官方简体中文汉化。
+（最新补丁v1.2.0）
 
 ## 免责声明
 
