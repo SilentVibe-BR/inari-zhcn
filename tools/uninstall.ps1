@@ -93,7 +93,7 @@ Write-Host ""
 Write-Host "已恢复 $done 个资源包和 catalog.bin。" -ForegroundColor Green
 if (Test-Path (Join-Path $aa "catalog.bin")) {
     $h = Get-Sha256 (Join-Path $aa "catalog.bin")
-    if ($h -eq "7B2F129B7C555D7E233ACF8B1B743AD07C0841E0A4AD7F1CC2FE3E968F60A6F7") {
+    if ($h -eq "3D20DD3589EBF1935FED2B6A9F2366FE19D311E81A5749082A1E58B1516916AE") {
         Write-Host "catalog.bin 与 Playtest 原版指纹一致，还原成功。" -ForegroundColor Green
     } else {
         Write-Host "catalog.bin 与原版指纹不同，可能备份来自其它游戏版本。" -ForegroundColor Yellow

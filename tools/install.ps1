@@ -25,12 +25,12 @@ $names = @(
 )
 $all = $names + "catalog.bin"
 
-# 原版文件指纹（Playtest 首发版）。只用于提示"当前文件是否还是原版"，不会阻断安装。
+# 原版文件指纹（Playtest 2026-12-24 更新版 BuildID 27645122）。只用于提示"当前文件是否还是原版"，不会阻断安装。
 $vanilla = @{
-    "catalog.bin"                                              = "7B2F129B7C555D7E233ACF8B1B743AD07C0841E0A4AD7F1CC2FE3E968F60A6F7"
-    "localization-assets-korean(ko)_assets_all.bundle"         = "D29F24304BE2908D38DDB122676EDEDE8A8C9DD26166DF29FEF05A68A07FC594"
+    "catalog.bin"                                              = "3D20DD3589EBF1935FED2B6A9F2366FE19D311E81A5749082A1E58B1516916AE"
+    "localization-assets-korean(ko)_assets_all.bundle"         = "85A5D2F584CE19AE588679F7A3F68F462B476818FB49BD016DB20E0A2BBDD5C5"
     "localization-locales_assets_all.bundle"                   = "884E52F3C34DF842418FAB64ED7916234B50636F32F9B61776BDDC3D723DDE65"
-    "localization-string-tables-korean(ko)_assets_all.bundle"  = "F3E44B8EC0731F3239F479FE19E34543E161FEB46467270D1DCDCD9D800BDE35"
+    "localization-string-tables-korean(ko)_assets_all.bundle"  = "B64B5DB4D8B4D7C460612C5D66EB05025994207D2EE5BF0467A7B36F8DA437C3"
 }
 
 function Get-InariGameFromSteam {
