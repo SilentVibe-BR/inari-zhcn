@@ -135,7 +135,7 @@
   "table": "DialogueTable",
   "id": 125136776773771265,
   "key": "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_F6ED91_DIALOGUE",
-  "zh": "<shake t=1>都是为了什么？</shake>"
+  "zh": "<shake t=1>又都是为了什么？</shake>"
  },
  {
   "table": "DialogueTable",
@@ -321,7 +321,7 @@
   "table": "DialogueTable",
   "id": 128438975230996481,
   "key": "DLG_TIMELINE_CUTSCENE_KanaeRoom_Soldier_194C12_DIALOGUE",
-  "zh": "那位……<waitfor=0.2>被称为<size=30><color=yellow>处刑者<color=white><size=25>的人，<waitfor=0.4>\n在日落时攻破了城墙……"
+  "zh": "那位……<waitfor=0.2>被称为<size=30><color=yellow>处刑者<color=white><size=25>的人，<waitfor=0.4>在日落时攻破了城墙……"
  },
  {
   "table": "DialogueTable",
@@ -1575,7 +1575,7 @@
   "table": "DialogueTable",
   "id": 141425588504051713,
   "key": "DLG_Timeline_Kanae_ElevatorStart1_DialogueTrack_B0A7C5_DIALOGUE",
-  "zh": "<shake t=1>可是……这，<waitfor=0.3>这实在……"
+  "zh": "<shake t=1>可是……这？<waitfor=0.3>这……"
  },
  {
   "table": "DialogueTable",
@@ -1605,7 +1605,7 @@
   "table": "DialogueTable",
   "id": 141426706579668993,
   "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue_F64503_DIALOGUE",
-  "zh": "这事从来由不得你。"
+  "zh": "……这事从来由不得你。"
  },
  {
   "table": "DialogueTable",
@@ -1689,7 +1689,7 @@
   "table": "DialogueTable",
   "id": 142107108814307328,
   "key": "DLG_Timeline_Kanae_ElevatorStart1_Dialogue(1)_50B5D7_DIALOGUE",
-  "zh": "<size=30>通知<waitfor=0.1><size=35>{impact s=0.3 t=1}全体单位。{/impact}<waitfor=0.4><size=30>处刑者正逼近\n公主。"
+  "zh": "<size=30>通知<waitfor=0.1><size=35>{impact s=0.3 t=1}全体单位。{/impact}<waitfor=0.4><br><size=30>处刑者正逼近公主。"
  },
  {
   "table": "DialogueTable",
@@ -1965,7 +1965,7 @@
   "table": "DialogueTable",
   "id": 143554177210990592,
   "key": "DLG_Timeline_ch01_ikane_demoEnd_Ikane_F9BCBE_DIALOGUE",
-  "zh": "时候到了。"
+  "zh": "那么，时候到了。"
  },
  {
   "table": "DialogueTable",
@@ -2121,7 +2121,7 @@
   "table": "DialogueTable",
   "id": 143866166550413312,
   "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_D4DA9A_DIALOGUE",
-  "zh": "<speed=0.5>……<waitfor=0.4>{impact t=1}！！{/impact}"
+  "zh": "<speed=0.5>……<waitfor=0.4>{impact t=1}！！！{/impact}"
  },
  {
   "table": "DialogueTable",
@@ -2145,7 +2145,7 @@
   "table": "DialogueTable",
   "id": 143867207354368000,
   "key": "DLG_Timeline_NPC_Interact_Template2_Dialogue_6E345A_DIALOGUE",
-  "zh": "<size=20><shake>饶、<waitfor=0.2>饶了我吧，我……<waitfor=0.2>我、<waitfor=0.2>我立刻回家……"
+  "zh": "<size=20><shake>饶、<waitfor=0.2>饶了我吧，我……<waitfor=0.2>我、<waitfor=0.2>我立刻回家……我保证！"
  },
  {
   "table": "DialogueTable",
@@ -2205,7 +2205,7 @@
   "table": "DialogueTable",
   "id": 145275492448067584,
   "key": "DLG_Timeline_ch01_aki_radio_Dialogue(1)_3D46C9_DIALOGUE",
-  "zh": "高天界，<waitfor=0.3>是吗。"
+  "zh": "高天界，<waitfor=0.3>是吗……"
  },
  {
   "table": "DialogueTable",
@@ -2283,7 +2283,7 @@
   "table": "DialogueTable",
   "id": 145275492469039115,
   "key": "DLG_Timeline_ch01_aki_radio_AkiTele_44872F_DIALOGUE",
-  "zh": "<emotion=glitch><color=#AD9000>我——<size=30><waitfor=1.0>{impact s=0.25 t=1}我们{/impact}<waitfor=0.4 ><size=25>不能从命。"
+  "zh": "<emotion=glitch><color=#AD9000>我——<size=30><waitfor=1.0>{impact s=0.25 t=1}我们{/impact}<waitfor=0.4><size=25>不能从命。"
  },
  {
   "table": "DialogueTable",
@@ -5445,7 +5445,7 @@
   "table": "TutorialTable",
   "id": 144265283499974657,
   "key": "soul_flame_popup_p2_common_2",
-  "zh": "触碰灵魂之焰可<color=yellow>提升移动速度。</color>"
+  "zh": "触碰灵魂之焰可<color=yellow>暂时提升移动速度。</color>"
  },
  {
   "table": "TutorialTable",
@@ -5511,7 +5511,7 @@
   "table": "BarkTable",
   "id": 143874185292144640,
   "key": "DLG_Bark_Kanae_Lv012_Rifleman1_Panic_70BFDF_DIALOGUE",
-  "zh": "<size=30><shake>等、<waitfor=0.3>等等……处刑者？！为什么……！<waitfor=1.5>"
+  "zh": "<size=30><shake>等、<waitfor=0.3>等等……处刑者？！为什么……？！<waitfor=1.5>"
  },
  {
   "table": "BarkTable",
@@ -5595,7 +5595,7 @@
   "table": "BarkTable",
   "id": 356252193382402,
   "key": "DLG_Bark_Kanae_Lv012_Researcher_Talk_ADD9EE_DIALOGUE",
-  "zh": "……哦，<waitfor=0.2>呃，<waitfor=0.2>当然。<waitfor=0.5>我先去核对去年冬天的库存。"
+  "zh": "……哦，<waitfor=0.2>呃，<waitfor=0.2>当然。<waitfor=0.5><br>我先去核对去年冬天的库存。"
  },
  {
   "table": "BarkTable",
